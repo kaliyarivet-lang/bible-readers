@@ -1,0 +1,4 @@
+Brenton Greek Septuagint with Apocrypha. Public domain.
+https://ebible.org/grcbrent/copyright.htm
+Downloaded from https://harmony.cx/Scriptures/grcbrent_usfm.zip
+USFM formatting converted; Greek words and punctuation preserved.

@@ -1,0 +1,11 @@
+{
+  "name": "bible-readers",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "python3 scripts/build_site.py",
+    "check": "python3 scripts/validate_portable.py",
+    "test:bookmarks": "node scripts/test_bookmarks.mjs"
+  }
+}

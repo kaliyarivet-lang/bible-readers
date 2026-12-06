@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="description" content="Read the entire Hebrew Bible with Sefaria's vocalized Hebrew, verse-aligned King James translation, and word-by-word grammar and roots.">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preload" href="./assets/fonts/miqra-hebrew-color.ttf?v=frank1" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=portable1">
+  <script>try{const p=JSON.parse(localStorage.getItem('miqra:preferences')||'{}');if(p.theme==='dark'||(!p.theme&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark';}catch{}</script>
+  <title>Miqra · Hebrew Bible Reader</title>
+</head>
+<body>
+  <a class="skip-link" href="#reading">Skip to the text</a>
+  <header class="app-header">
+    <a class="brand" href="#Genesis/1" aria-label="Miqra home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 25V8M16 8C12 5 7 5 3 6v18c5-1 9 0 13 3 4-3 8-4 13-3V6c-4-1-9-1-13 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11c2 0 4 .5 6 1.5M7 16c2 0 4 .5 6 1.5M20 12.5c2-1 4-1.5 6-1.5M20 17.5c2-1 4-1.5 6-1.5" stroke="currentColor" stroke-width="1.2"/></svg></span><span>Miqra<span class="brand-subtitle">HEBREW BIBLE READER</span></span></a>
+    <div class="header-right"><a class="collection-link" href="../">All readers</a><button id="theme-toggle" class="icon-button" aria-label="Switch to dark theme" title="Change theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 14.1A8.8 8.8 0 0 1 9.9 3.5a8.8 8.8 0 1 0 10.6 10.6Z"/></svg></button><button id="settings-toggle" class="icon-button" aria-label="Reading preferences" aria-expanded="false" aria-controls="preferences"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="var(--surface)"/><circle cx="15" cy="17" r="3" fill="var(--surface)"/></svg></button></div>
+  </header>
+  <div class="workspace">
+    <aside class="library" id="library" aria-label="Bible library">
+      <div class="library-heading"><h2>Your library</h2><span class="library-count">24 books</span></div>
+      <div class="library-tabs" role="tablist" aria-label="Library views"><button class="active" id="books-tab" role="tab" aria-selected="true" aria-controls="book-list">Books</button><button id="saved-tab" role="tab" aria-selected="false" aria-controls="saved-list">Bookmarks <span id="saved-count">0</span></button></div>
+      <div class="book-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input type="search" id="book-search" placeholder="Find a book…" aria-label="Find a book" autocomplete="off"></div>
+      <nav id="book-list" aria-label="Books of the Hebrew Bible"><p class="loading-label">Opening the library…</p></nav>
+      <div id="saved-list" hidden></div>
+      <section id="bookmark-transfer" class="bookmark-transfer" aria-label="Transfer bookmarks" hidden></section>
+      <div class="library-footer"><span class="hebrew library-hebrew" lang="he" dir="rtl">תּוֹרָה · נְבִיאִים · כְּתוּבִים</span><span>The complete Tanakh</span><button class="text-button" id="source-link">About the texts</button></div>
+    </aside>
+    <main class="reader-main" id="reading" tabindex="-1">
+      <div class="reader-toolbar">
+        <button id="library-toggle" class="compact-button mobile-library" aria-controls="library" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16 5l4-1 4 15-4 1z"/></svg>Books</button>
+        <div class="breadcrumb"><span id="section-label">Torah</span><span class="breadcrumb-slash">/</span><span id="book-label">Genesis</span></div>
+        <div class="chapter-controls"><button id="prev-chapter" class="icon-button small" aria-label="Previous chapter" title="Previous chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m14 7-5 5 5 5"/></svg></button><label class="select-wrap"><span class="sr-only">Chapter</span><select id="chapter-select" aria-label="Chapter"><option>Chapter 1</option></select></label><button id="next-chapter" class="icon-button small" aria-label="Next chapter" title="Next chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m10 7 5 5-5 5"/></svg></button></div>
+      </div>
+      <section id="preferences" class="preferences" hidden aria-label="Reading preferences">
+        <div class="preference-title"><h2>Make it yours</h2><button id="close-preferences" class="icon-button small" aria-label="Close preferences">×</button></div>
+        <div class="preference-grid"><label class="font-control">Hebrew size <span><button id="font-smaller" aria-label="Smaller Hebrew text">A−</button><output id="font-size-value">32</output><button id="font-larger" aria-label="Larger Hebrew text">A+</button></span></label><label class="switch-label">KJV translation<input id="show-english" type="checkbox" checked><span class="switch"></span></label><label class="switch-label">Cantillation marks<input id="show-accents" type="checkbox" checked><span class="switch"></span></label><label class="switch-label">O-vowel colors<input id="show-colors" type="checkbox" checked><span class="switch"></span></label></div>
+        <p class="preferences-note">Your place and preferences are remembered on this device.</p>
+      </section>
+      <div class="reading-content">
+        <section class="chapter-heading"><div class="chapter-eyebrow" id="chapter-eyebrow">THE FIRST BOOK OF THE TORAH</div><div class="chapter-title-row"><h1 id="chapter-title">Genesis 1</h1><span class="hebrew chapter-hebrew-title" id="chapter-hebrew-title" dir="rtl" lang="he">בְּרֵאשִׁית</span></div><div class="chapter-description"><span id="chapter-meta">Sefaria Hebrew · King James translation</span><button class="bookmark-button" id="bookmark" aria-label="Bookmark this chapter" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4h12v17l-6-4-6 4V4Z"/></svg><span>Bookmark chapter</span></button></div></section>
+        <div class="vowel-legend" aria-label="Pronunciation color key"><span class="legend-intro">A little help with the vowels</span><span class="legend-item"><span class="hebrew vowel-sample" lang="he">אׇ</span><span>Qamatz qatan <b>o</b></span></span><span class="legend-item"><span class="hebrew vowel-sample" lang="he">אֳ</span><span>Ḥataf qamatz <b>ŏ</b></span></span><button id="legend-help" class="icon-button legend-help" aria-label="About the vowel colors">?</button></div>
+        <div class="verse-tools"><span class="tap-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 13V5a2 2 0 0 1 4 0v7l1-1a2 2 0 0 1 3 0l2 3-2 7h-7l-5-7a2 2 0 0 1 3-2l1 1Z"/></svg>Tap a Hebrew word to explore it</span><label class="verse-jump"><span>Verse</span><select id="verse-select" aria-label="Jump to verse"><option value="1">1</option></select></label></div>
+        <div id="verses" aria-live="polite" aria-busy="true"><div class="reader-loading"><span class="loading-circle"></span><p>Opening the text…</p></div></div>
+        <div id="chapter-end" class="chapter-end" hidden><div class="chapter-end-rule"></div><span class="hebrew chapter-end-mark" lang="he">ס</span><div class="chapter-end-rule"></div></div>
+        <nav class="bottom-nav" aria-label="Chapter navigation"><button id="bottom-prev" class="compact-button">Previous chapter</button><span id="bottom-chapter">Genesis 1</span><button id="bottom-next" class="compact-button primary">Next chapter</button></nav>
+        <details id="about" class="about-texts"><summary>About the texts & pronunciation</summary><div class="about-content"><h3>A reader grounded in its sources</h3><p>The Hebrew is <a href="https://www.sefaria.org/texts/Tanakh" target="_blank" rel="noopener">Sefaria’s</a> <em>Miqra according to the Masorah</em> (MAM). Its own explicitly encoded qamatz qatan (ׇ) is teal and slightly enlarged; ḥataf qamatz (ֳ) is terracotta. Ordinary qamatz (ָ) keeps its normal appearance. This is a pronunciation aid for the O-versus-A distinction you requested, not a full phonetic transcription. The precise vowel quality varies by reading tradition.</p><p>Word analysis comes from the <a href="https://github.com/openscriptures/morphhb" target="_blank" rel="noopener">Open Scriptures Hebrew Bible</a>. Meanings and documented lexical roots come from the <a href="https://github.com/openscriptures/HebrewLexicon" target="_blank" rel="noopener">Open Scriptures Hebrew Lexicon</a> (Strong’s and BDB). Morphology is matched to the Hebrew text conservatively. Where a textual difference prevents a reliable match, the panel says so. Hebrew and Biblical Aramaic are both supported.</p><p>The English is the <a href="https://ebible.org/eng-kjv/" target="_blank" rel="noopener">King James Version</a>. Hebrew verse numbering controls the reader; a different KJV reference is shown when needed. Shared or divided verses and Psalm titles are labeled. KJV wording is not rewritten to match the Hebrew.</p><p>Where Sefaria distinguishes <em>qere</em> (read) from <em>ketiv</em> (written), the reading form appears in the text; its written variant is noted in the word panel. Roots are shown only where the lexical source supplies them. A noun’s root need not have the same meaning as the noun.</p><h3>Credits & licenses</h3><p>MAM: CC BY-SA 4.0, from Sefaria / Hebrew Wikisource. OSHB morphology: CC BY 4.0, Open Scriptures Hebrew Bible Project. Lexicon: CC BY 4.0, Open Scriptures Hebrew Lexicon Project; underlying Strong’s/BDB dictionaries are public domain. KJV: public domain in the United States; rights differ in some countries. Versification data: Copenhagen Alliance / SIL. Hebrew typography: Miqra Frank, adapted from Sefaria’s Taamey Frank CLM by Yoram Gnat, under GPL v2 with the font-embedding exception. <a href="./assets/font-source/miqra-frank-source.zip">Font source and modification files</a>. Interface: Inter; English: Source Serif 4, both under the SIL Open Font License. <a href="./data/credits.json" target="_blank" rel="noopener">Full source and license details</a>.</p><p id="coverage-note"></p><p class="about-version">Miqra · Built for close, unhurried reading.</p></div></details>
+      </div>
+    </main>
+    <aside class="word-panel" id="word-panel" aria-label="Word study">
+      <div class="word-panel-heading"><div><span class="panel-spark" aria-hidden="true">✧</span><h2>Word study</h2></div><button class="icon-button small" id="close-word" aria-label="Close word study" hidden>×</button></div>
+      <div id="word-content" aria-live="polite"><div class="word-empty"><div class="word-empty-glyph hebrew" lang="he">א</div><h3>Every word has a story.</h3><p>Select a Hebrew word to see its meaning, grammar, and lexical root.</p><div class="word-empty-divider"></div><div class="word-feature"><span>01</span><div><strong>Meaning</strong><p>Dictionary form & definition</p></div></div><div class="word-feature"><span>02</span><div><strong>Grammar</strong><p>Part of speech & parsing</p></div></div><div class="word-feature"><span>03</span><div><strong>Root</strong><p>The word’s lexical family</p></div></div><p class="word-empty-foot">All here, without leaving the page.</p></div></div>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script type="module" src="./app.js?v=portable1"></script>
+</body>
+</html>

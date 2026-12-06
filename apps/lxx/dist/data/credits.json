@@ -1,0 +1,262 @@
+{
+  "application": "Septuagint Reader",
+  "greek": {
+    "name": "Brenton Greek Septuagint with Apocrypha",
+    "compiler": "Sir Lancelot C. L. Brenton",
+    "sourceUrl": "https://ebible.org/details.php?id=grcbrent",
+    "copyrightUrl": "https://ebible.org/grcbrent/copyright.htm",
+    "downloadUrl": "https://harmony.cx/Scriptures/grcbrent_usfm.zip",
+    "license": "Public domain",
+    "archiveSha256": "9de434f4922f85a475276e4754f6d114dee0f3bf5323d90dcd559a1f8286e9a4",
+    "changes": "USFM structure and whitespace converted to reading records. Greek words and punctuation retained, including paragraph continuations, lettered verse labels and the Lamentations preface. No Greek text from CATSS or the Rahlfs transcription is displayed.",
+    "editionNotes": [
+      "Ezra and Nehemiah remain together as 2 Esdras in 23 chapters.",
+      "Daniel, Susanna and Bel follow the Theodotion tradition printed by Brenton.",
+      "Psalm 151 and 1–4 Maccabees are included. The edition does not include Psalms of Solomon or a separate complete Odes collection.",
+      "Source typography and occasional transcription peculiarities are preserved; this is a reading edition, not a new critical text."
+    ]
+  },
+  "english": {
+    "label": "Brenton Septuagint · eBible edition",
+    "credit": "English translation by Sir Lancelot Charles Lee Brenton. Public domain. Electronic text supplied by eBible.org.",
+    "license": "Public domain",
+    "links": [
+      {
+        "label": "Brenton English source and downloads",
+        "url": "https://ebible.org/find/details.php?id=eng-Brenton"
+      },
+      {
+        "label": "English text public-domain notice",
+        "url": "https://ebible.org/eng-Brenton/copyright.htm"
+      },
+      {
+        "label": "History of Brenton’s editions (IOSCS)",
+        "url": "https://septuaginta.uni-goettingen.de/ioscs/brenton/"
+      },
+      {
+        "label": "Independent Brenton 4 Maccabees witness (CCEL)",
+        "url": "https://www.ccel.org/ccel/brenton/lxx2/files/MaccabeesIV/index.html"
+      }
+    ],
+    "editionNote": "The source includes documented corrections to the 1870 printed diglot. The reader preserves its traditional wording and source notes; it does not use LXX2012 or Updated Brenton.",
+    "alignmentNote": "The paired Brenton Greek and English follow Septuagint numbering. Original suffix labels are retained. Edition-specific gaps and the Sirach 7 clause mapping are labeled at the affected verses.",
+    "sourceDate": "2026-12-02",
+    "sha256": "19ea0ae9e48118d60b9d4e352df737d33de7694c069111eda18906a11895ed1c"
+  },
+  "morphology": {
+    "method": "Possible analyses matched by word form, not contextual parsing of the Septuagint.",
+    "sources": [
+      {
+        "name": "MorphGNT: SBLGNT Edition 6.12",
+        "sourceUrl": "https://github.com/morphgnt/sblgnt",
+        "commit": "aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "Tauber, J. K., ed. (2017) MorphGNT: SBLGNT Edition. Version 6.12. DOI 10.5281/zenodo.376200.",
+        "changes": "Distinct grammatical analyses of exact normalized surface forms extracted as attested possibilities. NT verse references preserve provenance; no New Testament verse text is displayed."
+      },
+      {
+        "name": "Perseus Morpheus raw analyses archived by Open Scriptorium",
+        "sourceUrl": "https://github.com/OpenScriptorium/lxx-morph",
+        "mirrorUrl": "https://git.sr.ht/~sethkush/lxx-morph",
+        "commit": "0a23df295de5e5710724c8b6e84edf99e89348aa",
+        "license": "CC BY 4.0 for Open Scriptorium morphology data",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "attribution": "Raw LXX morphology data by Seth Kushniryk, Open Scriptorium, generated with Perseus Morpheus. Perseus Morpheus: Tufts University / Perseus Digital Library, CC BY-SA 3.0 US.",
+        "parserSourceUrl": "https://github.com/PerseusDL/morpheus",
+        "parserLicenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/us/",
+        "changes": "Only *.worklist.jsonl candidate arrays and *.resolved.jsonl single-candidate records are used. The truncated morpheus_hint records appear separately. No finalized JSON analyses, AI disambiguation, lexical correction passes or CATSS overlay corrections are imported. Matching case, Unicode normalization, grave/acute accent and apostrophe typography is normalized; all-capital forms have an explicitly marked diacritic-insensitive fallback."
+      }
+    ],
+    "limitations": [
+      "Automatic Morpheus candidates may include archaic or dialectal forms and parsing errors.",
+      "MorphGNT proves a form was analyzed that way in its NT context, not that the same role applies in this LXX verse.",
+      "Equivalent analyses from the two sources are combined with both provenance records retained.",
+      "Some forms have only a limited hint or no independent analysis; the interface identifies these gaps."
+    ]
+  },
+  "lexicon": {
+    "sources": [
+      {
+        "name": "Liddell–Scott–Jones Greek-English Lexicon (Perseus)",
+        "url": "https://github.com/PerseusDL/lexica",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Text provided under a CC BY-SA license by Perseus Digital Library, http://www.perseus.tufts.edu/, with funding from the National Endowment for the Humanities.",
+        "bibliography": "Henry George Liddell and Robert Scott. A Greek-English Lexicon. Revised and augmented throughout by Sir Henry Stuart Jones, with Roderick McKenzie. Oxford: Clarendon Press, 1940. Machine-readable text: Perseus Project, Tufts University, 1995.",
+        "changes": "Beta Code converted to Unicode; TEI formatting converted to plain text; source translation phrases or an opening entry excerpt used as a preview; selected entries divided into downloadable shards. No editorial corrections to dictionary content."
+      },
+      {
+        "name": "Jeffrey Dodson Greek Lexicon",
+        "url": "https://github.com/biblicalhumanities/Dodson-Greek-Lexicon",
+        "license": "CC0 1.0 / public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "attribution": "John Jeffrey Dodson; conversion by Ulrik Sandborg-Petersen; XML by the Biblical Humanities community."
+      },
+      {
+        "name": "Morphological Lexicon of the Greek New Testament",
+        "url": "https://github.com/morphgnt/morphological-lexicon",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "attribution": "James Tauber and MorphGNT contributors. Used for explicit lexical cross-references and concise fallback glosses."
+      }
+    ],
+    "derivativeLicense": "CC BY-SA 4.0 for the combined mapping and LSJ representation. The underlying sources retain their stated licenses.",
+    "transliteration": "Generated scholarly-style romanization from the dictionary headword, with long eta/omega and rough breathing represented. It is not a phonetic pronunciation guide.",
+    "notes": [
+      "Dictionary senses are not contextually resolved verse translations.",
+      "Greek dictionary headwords, not inferred Semitic-style roots, identify words.",
+      "Homographs and source alternatives are preserved."
+    ]
+  },
+  "coverage": {
+    "greekVerses": 28597,
+    "englishVerses": 28617,
+    "verses": 28619,
+    "words": 577381,
+    "analyzedWords": 526688,
+    "ambiguousAnalysisWords": 340337,
+    "morphGntMatchedWords": 470282,
+    "lexiconMatchedWords": 543388,
+    "candidateLexiconMatchedWords": 525232,
+    "ambiguousLexicalWords": 509336,
+    "hintOnlyWords": 18550,
+    "hintLexiconMatchedWords": 18156,
+    "unavailableAnalysisWords": 32143,
+    "chapters": 1104,
+    "greekMissingVerses": 20,
+    "noteOnlyRows": 1,
+    "unnumberedIntroductions": 1,
+    "books": 52,
+    "dictionaryEntries": 17340,
+    "lemmas": 24876
+  },
+  "greekMissingVerseRecords": [
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "12",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "13",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "14",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "15",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "16",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "17",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "18",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "19",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "20",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "21",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "22",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "23",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "24",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "25",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "26",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "27",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "28",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "29",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "30",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    },
+    {
+      "book": "1sa",
+      "chapter": 17,
+      "verse": "31",
+      "note": "Brenton’s Alexandrine appendix reading. The paired Greek source follows the shorter Vatican text here and has no verse at this label; the English has been preserved without inventing Greek words."
+    }
+  ],
+  "combinedDataLicense": "CC BY-SA 4.0 for the combined data adaptation and dictionary mapping. The public-domain scriptures and all individually attributed source components retain their original terms.",
+  "editorialNotes": [
+    "Greek headwords identify dictionary forms; no Semitic-style consonantal roots are invented.",
+    "English and Greek lettered verse labels are preserved. Sirach 7 clause alignment and the English-only 1 Samuel 17 appendix are documented in their reading rows.",
+    "No external text or morphology service is required at runtime."
+  ]
+}

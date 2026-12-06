@@ -1,0 +1,11 @@
+{
+  "font": "Taamey Frank CLM Medium",
+  "author": "Yoram Gnat",
+  "version": "0.110",
+  "sefariaCommit": "ff252133ad02c0e9e90c141d1976c4ad9b0d56d7",
+  "sefariaFontUrl": "https://raw.githubusercontent.com/Sefaria/Sefaria-Project/ff252133ad02c0e9e90c141d1976c4ad9b0d56d7/static/fonts/Taamey-Frank/TaameyFrankCLM-Medium.ttf",
+  "upstreamSourceUrl": "https://culmus.sourceforge.io/taamim/TaameyFrankCLM.zip",
+  "sourceArchiveSha256": "3b1674c49ee87db8eb3c220a9b2d7525b631c39b85a8b932bb86f65aeff97925",
+  "fontSha256": "f558d3564d385a6a512ce938705f47236e71457e8aa4ad9eaf6cebc3e17b991c",
+  "evidence": "https://github.com/Sefaria/Sefaria-Project/blob/master/static/css/fonts.scss"
+}

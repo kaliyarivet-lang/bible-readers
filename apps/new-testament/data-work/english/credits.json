@@ -1,0 +1,36 @@
+{
+  "name": "Douay–Rheims Bible, Challoner revision",
+  "shortName": "Douay–Rheims",
+  "language": "English",
+  "tradition": "Catholic",
+  "edition": "Bishop Richard Challoner’s revision, 1749–1752",
+  "textBasis": "Latin Vulgate",
+  "license": "Public domain in the USA",
+  "licenseUrl": "https://www.gutenberg.org/ebooks/1581",
+  "sourceUrl": "https://www.gutenberg.org/ebooks/1581",
+  "downloadUrl": "https://www.gutenberg.org/ebooks/1581.txt.utf-8",
+  "sourceTitle": "The Bible, Douay-Rheims, Complete",
+  "sourceRevision": "2023-09-23",
+  "sourceSha256": "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007",
+  "attribution": "Public-domain Douay–Rheims, revised by Bishop Richard Challoner. Digital source: Project Gutenberg eBook 1581; transcription credited to Dennis McCarthy and Tad Book.",
+  "notice": "A free Catholic English translation of the Latin Vulgate, paired here with the SBLGNT Greek critical edition. It is a parallel translation, not an interlinear rendering of the Greek words.",
+  "changes": "New Testament extracted into 27 books and 260 chapters. Whitespace normalized; original wording and punctuation retained. Historical annotations stored separately from scripture. Explicit verse splits and joins follow the actual SBLGNT division, with original Douay–Rheims references retained. Source verses absent from the Greek reading text remain available in English.",
+  "sourceVerseCount": 7949,
+  "alignedRowCount": 7957,
+  "englishOnlyRowCount": 30,
+  "wordingVerification": "For every book, whitespace-normalized concatenation of every aligned English row equals the original Douay–Rheims scripture text exactly, including punctuation. All historical annotations are retained exactly once. Every Greek source verse has a nonempty English pairing.",
+  "alignmentResearch": {
+    "name": "STEPBible TVTMS, Translators’ Versification Traditions",
+    "attribution": "Tyndale House, Cambridge, and STEPBible.org",
+    "sourceUrl": "https://github.com/STEPBible/STEPBible-Data/tree/master/Versification",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "Used to identify candidate verse-boundary differences. This reader’s explicit split/join rules were checked against the actual Douay–Rheims and SBLGNT texts; it does not use a KJV-based automatic remapping."
+  },
+  "editionChecks": [
+    "https://ebible.org/engDRA/copyright.htm",
+    "https://ebible.org/engDRA/1CO09.htm",
+    "https://ebible.org/engDRA/1JN02.htm",
+    "https://ebible.org/engDRA/1TH01.htm"
+  ]
+}

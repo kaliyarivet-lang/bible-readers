@@ -1,0 +1,26 @@
+# Keep the complete exported app, including dist data and font-source files.
+/node_modules/
+/font-work/
+__pycache__/
+*.pyc
+*.log
+
+# Ignore newly downloaded raw corpora; retain the supplied source notices.
+/data-work/**
+!/data-work/**/
+!/data-work/kjv/20-PSAeng-kjv.usfm
+!/data-work/kjv/PSA051.htm
+!/data-work/kjv/README.md
+!/data-work/kjv/eng.vrs
+!/data-work/kjv/kjv-license.txt
+!/data-work/kjv/kjv-readme.md
+!/data-work/kjv/kjv_build.py
+!/data-work/kjv/ubs-versification-license.txt
+!/data-work/kjv/versification-license.txt
+!/data-work/kjv/versification-readme.md
+!/data-work/morphology/morph-license.md
+!/data-work/morphology/morphology-build.py
+!/data-work/morphology/morphology.mjs
+!/data-work/morphology/readme.md
+!/data-work/sefaria/sefaria_download.py
+!/data-work/sefaria/sefaria_tokenize.py

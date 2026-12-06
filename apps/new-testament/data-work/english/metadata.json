@@ -1,0 +1,490 @@
+{
+  "translation": "Douay–Rheims, Challoner revision",
+  "source": "https://www.gutenberg.org/ebooks/1581",
+  "download": "https://www.gutenberg.org/ebooks/1581.txt.utf-8",
+  "license": "Public domain in the USA",
+  "textBasis": "Latin Vulgate; compared historically with Hebrew, Greek, and other editions",
+  "sourceSha256": "7d10da78d8ec97db53b4e2bd8719cc01e16106b44937a673ba34aa534a04c007",
+  "books": [
+    {
+      "book": "Matthew",
+      "id": "matthew",
+      "chapters": 28,
+      "verses": 1070,
+      "verseCounts": [
+        25,
+        23,
+        17,
+        25,
+        48,
+        34,
+        29,
+        34,
+        38,
+        42,
+        30,
+        50,
+        58,
+        36,
+        39,
+        28,
+        26,
+        35,
+        30,
+        34,
+        46,
+        46,
+        39,
+        51,
+        46,
+        75,
+        66,
+        20
+      ]
+    },
+    {
+      "book": "Mark",
+      "id": "mark",
+      "chapters": 16,
+      "verses": 677,
+      "verseCounts": [
+        45,
+        28,
+        35,
+        40,
+        43,
+        56,
+        37,
+        39,
+        49,
+        52,
+        33,
+        44,
+        37,
+        72,
+        47,
+        20
+      ]
+    },
+    {
+      "book": "Luke",
+      "id": "luke",
+      "chapters": 24,
+      "verses": 1151,
+      "verseCounts": [
+        80,
+        52,
+        38,
+        44,
+        39,
+        49,
+        50,
+        56,
+        62,
+        42,
+        54,
+        59,
+        35,
+        35,
+        32,
+        31,
+        37,
+        43,
+        48,
+        47,
+        38,
+        71,
+        56,
+        53
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapters": 21,
+      "verses": 879,
+      "verseCounts": [
+        51,
+        25,
+        36,
+        54,
+        47,
+        72,
+        53,
+        59,
+        41,
+        42,
+        56,
+        50,
+        38,
+        31,
+        27,
+        33,
+        26,
+        40,
+        42,
+        31,
+        25
+      ]
+    },
+    {
+      "book": "Acts",
+      "id": "acts",
+      "chapters": 28,
+      "verses": 1004,
+      "verseCounts": [
+        26,
+        47,
+        26,
+        37,
+        42,
+        15,
+        59,
+        40,
+        43,
+        48,
+        30,
+        25,
+        52,
+        27,
+        41,
+        40,
+        34,
+        28,
+        40,
+        38,
+        40,
+        30,
+        35,
+        27,
+        27,
+        32,
+        44,
+        31
+      ]
+    },
+    {
+      "book": "Romans",
+      "id": "romans",
+      "chapters": 16,
+      "verses": 433,
+      "verseCounts": [
+        32,
+        29,
+        31,
+        25,
+        21,
+        23,
+        25,
+        39,
+        33,
+        21,
+        36,
+        21,
+        14,
+        23,
+        33,
+        27
+      ]
+    },
+    {
+      "book": "I Corinthians",
+      "id": "i-corinthians",
+      "chapters": 16,
+      "verses": 437,
+      "verseCounts": [
+        31,
+        16,
+        23,
+        21,
+        13,
+        20,
+        40,
+        13,
+        27,
+        33,
+        34,
+        31,
+        13,
+        40,
+        58,
+        24
+      ]
+    },
+    {
+      "book": "II Corinthians",
+      "id": "ii-corinthians",
+      "chapters": 13,
+      "verses": 255,
+      "verseCounts": [
+        23,
+        17,
+        18,
+        18,
+        21,
+        18,
+        16,
+        24,
+        15,
+        18,
+        33,
+        21,
+        13
+      ]
+    },
+    {
+      "book": "Galatians",
+      "id": "galatians",
+      "chapters": 6,
+      "verses": 149,
+      "verseCounts": [
+        24,
+        21,
+        29,
+        31,
+        26,
+        18
+      ]
+    },
+    {
+      "book": "Ephesians",
+      "id": "ephesians",
+      "chapters": 6,
+      "verses": 155,
+      "verseCounts": [
+        23,
+        22,
+        21,
+        32,
+        33,
+        24
+      ]
+    },
+    {
+      "book": "Philippians",
+      "id": "philippians",
+      "chapters": 4,
+      "verses": 104,
+      "verseCounts": [
+        30,
+        30,
+        21,
+        23
+      ]
+    },
+    {
+      "book": "Colossians",
+      "id": "colossians",
+      "chapters": 4,
+      "verses": 95,
+      "verseCounts": [
+        29,
+        23,
+        25,
+        18
+      ]
+    },
+    {
+      "book": "I Thessalonians",
+      "id": "i-thessalonians",
+      "chapters": 5,
+      "verses": 88,
+      "verseCounts": [
+        10,
+        20,
+        13,
+        17,
+        28
+      ]
+    },
+    {
+      "book": "II Thessalonians",
+      "id": "ii-thessalonians",
+      "chapters": 3,
+      "verses": 46,
+      "verseCounts": [
+        12,
+        16,
+        18
+      ]
+    },
+    {
+      "book": "I Timothy",
+      "id": "i-timothy",
+      "chapters": 6,
+      "verses": 113,
+      "verseCounts": [
+        20,
+        15,
+        16,
+        16,
+        25,
+        21
+      ]
+    },
+    {
+      "book": "II Timothy",
+      "id": "ii-timothy",
+      "chapters": 4,
+      "verses": 83,
+      "verseCounts": [
+        18,
+        26,
+        17,
+        22
+      ]
+    },
+    {
+      "book": "Titus",
+      "id": "titus",
+      "chapters": 3,
+      "verses": 46,
+      "verseCounts": [
+        16,
+        15,
+        15
+      ]
+    },
+    {
+      "book": "Philemon",
+      "id": "philemon",
+      "chapters": 1,
+      "verses": 25,
+      "verseCounts": [
+        25
+      ]
+    },
+    {
+      "book": "Hebrews",
+      "id": "hebrews",
+      "chapters": 13,
+      "verses": 303,
+      "verseCounts": [
+        14,
+        18,
+        19,
+        16,
+        14,
+        20,
+        28,
+        13,
+        28,
+        39,
+        40,
+        29,
+        25
+      ]
+    },
+    {
+      "book": "James",
+      "id": "james",
+      "chapters": 5,
+      "verses": 108,
+      "verseCounts": [
+        27,
+        26,
+        18,
+        17,
+        20
+      ]
+    },
+    {
+      "book": "I Peter",
+      "id": "i-peter",
+      "chapters": 5,
+      "verses": 105,
+      "verseCounts": [
+        25,
+        25,
+        22,
+        19,
+        14
+      ]
+    },
+    {
+      "book": "II Peter",
+      "id": "ii-peter",
+      "chapters": 3,
+      "verses": 61,
+      "verseCounts": [
+        21,
+        22,
+        18
+      ]
+    },
+    {
+      "book": "I John",
+      "id": "i-john",
+      "chapters": 5,
+      "verses": 105,
+      "verseCounts": [
+        10,
+        29,
+        24,
+        21,
+        21
+      ]
+    },
+    {
+      "book": "II John",
+      "id": "ii-john",
+      "chapters": 1,
+      "verses": 13,
+      "verseCounts": [
+        13
+      ]
+    },
+    {
+      "book": "III John",
+      "id": "iii-john",
+      "chapters": 1,
+      "verses": 14,
+      "verseCounts": [
+        14
+      ]
+    },
+    {
+      "book": "Jude",
+      "id": "jude",
+      "chapters": 1,
+      "verses": 25,
+      "verseCounts": [
+        25
+      ]
+    },
+    {
+      "book": "Revelation",
+      "id": "revelation",
+      "chapters": 22,
+      "verses": 405,
+      "verseCounts": [
+        20,
+        29,
+        22,
+        11,
+        14,
+        17,
+        17,
+        13,
+        21,
+        11,
+        19,
+        18,
+        18,
+        20,
+        8,
+        21,
+        18,
+        24,
+        21,
+        15,
+        27,
+        21
+      ]
+    }
+  ],
+  "totalBooks": 27,
+  "totalChapters": 260,
+  "totalVerses": 7949,
+  "sourceNotes": 409
+}

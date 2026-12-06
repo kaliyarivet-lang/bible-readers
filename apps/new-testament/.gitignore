@@ -1,0 +1,30 @@
+# Keep the complete exported app, including dist data and font-source files.
+/node_modules/
+/font-work/
+__pycache__/
+*.pyc
+*.log
+
+# Ignore newly downloaded raw corpora; retain the supplied source notices.
+/data-work/**
+!/data-work/**/
+!/data-work/english/README.md
+!/data-work/english/alignment-report.json
+!/data-work/english/credits.json
+!/data-work/english/gutenberg-license.txt
+!/data-work/english/metadata.json
+!/data-work/english/versification-license.txt
+!/data-work/greek/DATA_NOTES.md
+!/data-work/greek/README.md
+!/data-work/greek/SBLGNT-LICENSE.txt
+!/data-work/greek/SBLGNT-README.md
+!/data-work/greek/coverage.json
+!/data-work/greek/morphology.mjs
+!/data-work/greek/source-snapshot.json
+!/data-work/lexicon/README.md
+!/data-work/lexicon/coverage.json
+!/data-work/lexicon/credits.json
+!/data-work/lexicon/dodson-license.txt
+!/data-work/lexicon/dodson-provenance.txt
+!/data-work/lexicon/dodson-readme.md
+!/data-work/lexicon/morph-lexemes-readme.md

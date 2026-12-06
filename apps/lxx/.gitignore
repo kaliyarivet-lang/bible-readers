@@ -1,0 +1,10 @@
+# Keep the complete exported app, including dist data and font-source files.
+/node_modules/
+/font-work/
+__pycache__/
+*.pyc
+*.log
+
+# Ignore newly downloaded raw corpora; retain the supplied source notices.
+/data-work/**
+!/data-work/**/

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "dodson.xml",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/dodson.xml",
+    "sha256": "39c6cb8053ef0adeffac7bbec1d1bc4f96c69424f8e6668f19b4244d3f234639"
+  },
+  {
+    "file": "dodson-license.txt",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/LICENSE",
+    "sha256": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4"
+  },
+  {
+    "file": "dodson-readme.md",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/README.md",
+    "sha256": "eada5184215fba69ddd420438e55690fb4ca0c14fdaa1f04a3f6c555b045e839"
+  },
+  {
+    "file": "dodson-provenance.txt",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/README-ulrikp.txt",
+    "sha256": "2eea57fcefa555081d2834cdef44af5a1d000d90eb9ba0d58f4e1fe99c305d2c"
+  },
+  {
+    "file": "morph-lexemes.yaml",
+    "repo": "morphgnt/morphological-lexicon",
+    "commit": "0dca2af89f413cbb24f617ddbdc347e9d798ddf3",
+    "url": "https://raw.githubusercontent.com/morphgnt/morphological-lexicon/0dca2af89f413cbb24f617ddbdc347e9d798ddf3/lexemes.yaml",
+    "sha256": "16e8c79e1cfd57bde6d2917e7cc9e1f173bac92d11eac2cdb06ef0dcc7dab0c8"
+  },
+  {
+    "file": "morph-lexemes-readme.md",
+    "repo": "morphgnt/morphological-lexicon",
+    "commit": "0dca2af89f413cbb24f617ddbdc347e9d798ddf3",
+    "url": "https://raw.githubusercontent.com/morphgnt/morphological-lexicon/0dca2af89f413cbb24f617ddbdc347e9d798ddf3/README.md",
+    "sha256": "01a35c4734ead7d3b09dd8d9b37a311a11f891f93181857a83773d73fb308c46"
+  }
+]

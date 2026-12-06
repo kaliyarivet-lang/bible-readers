@@ -1,0 +1,15 @@
+{
+  "sourceUrl": "https://harmony.cx/Scriptures/eng-Brenton_usfm.zip",
+  "archive": "eng-Brenton-current_usfm.zip",
+  "sha256": "19ea0ae9e48118d60b9d4e352df737d33de7694c069111eda18906a11895ed1c",
+  "scriptureBooks": 52,
+  "ancillaryUsfmFiles": 7,
+  "usfmFiles": 59,
+  "otherFiles": [
+    "copr.htm",
+    "dejavusans.css",
+    "keys.asc",
+    "signature.txt.asc"
+  ],
+  "historicalAlternateRequired": false
+}

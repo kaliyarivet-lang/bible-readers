@@ -1,0 +1,794 @@
+[
+  {
+    "path": "data-work/greek/grcbrent_usfm.zip",
+    "sha256": "9de434f4922f85a475276e4754f6d114dee0f3bf5323d90dcd559a1f8286e9a4"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/07-JOSgrcbrent.usfm",
+    "sha256": "eb0727d858861fb7be702c630abb9107e650b8c374cbec51153b07a6bfdab287"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/47-BARgrcbrent.usfm",
+    "sha256": "8189bfed284726351cfc179eae1582efa82e74e0178ee12dec4ba22b826fd63d"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/19-JOBgrcbrent.usfm",
+    "sha256": "8430674a5b64b290f202116710a8718d3084c43bfc29f0cf0c35e798f5640974"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/50-SUSgrcbrent.usfm",
+    "sha256": "23a11bbb43c30decce51eea9787e286497b4b3015d2e9ecb6893e7ca0c3f5514"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/04-LEVgrcbrent.usfm",
+    "sha256": "b1265594ff4dd7a0fa957f9d4c1772164b4695e2106c6973bc94fc629db2a1ba"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/16-EZRgrcbrent.usfm",
+    "sha256": "722193a5cfe90be0494d227fa05b5a956415dac37f3faa951cf22a39d14502dc"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/41-TOBgrcbrent.usfm",
+    "sha256": "3a2b594d3f3e2fd3147c5ed7695ce69c4c199430f330fc0123ed70e493d85879"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/48-LJEgrcbrent.usfm",
+    "sha256": "5104048e00761bcb6af8f0bc46d9753386c6c26aa4fa53d84229b48a7b9f89e5"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/46-SIRgrcbrent.usfm",
+    "sha256": "501230558d0179eb344e50d29cf2f00b21348c416caf36e21ad231a9b823fd22"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/38-HAGgrcbrent.usfm",
+    "sha256": "7234193cff794125aaaeb128a2a507180cb4f7dcd9770d529abf89194850e05a"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/31-AMOgrcbrent.usfm",
+    "sha256": "7cf9acffe4eaacceabde5ebc7420aa969aee978ac884a69b129305a1be27aa9b"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/06-DEUgrcbrent.usfm",
+    "sha256": "de96841e8c16236d32de48af97f3dbd9d91e9435aeaf3e3515604f8553917984"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/08-JDGgrcbrent.usfm",
+    "sha256": "119228a5d0430181a2137c832c920c41bae5b54cd0f1bdb44829aa5c58286031"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/52-1MAgrcbrent.usfm",
+    "sha256": "a0b9b59b4d6c4dcdf545751fbea3e3756790c0e2e973bfbeb0a762d47cc4522f"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/34-MICgrcbrent.usfm",
+    "sha256": "ce5005f9b16d5ed7b38230398430a22d28fcecc3aff6c91adab2722af6bf1510"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/42-JDTgrcbrent.usfm",
+    "sha256": "21538ecf2471cb32df2d9f71347b92ec5f49ce7d61c495cfa929a2a77353643e"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/03-EXOgrcbrent.usfm",
+    "sha256": "a8a3255196adbf0382da118a62d618515dca4b09620adbfdb5004adfcfa53a22"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/39-ZECgrcbrent.usfm",
+    "sha256": "4a2120802007767b5d9c47ab72b54333ecde0380866470bf704a036403d7a370"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/43-ESGgrcbrent.usfm",
+    "sha256": "b0f3e7fb62d71075aaf8f7186c1b225cfe1970cb5d83498c9d788a63532d9cda"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/55-MANgrcbrent.usfm",
+    "sha256": "d488dabd6bac6f5456d1688cf8d4debc47afb2fb963700457ae649184ae424cd"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/22-ECCgrcbrent.usfm",
+    "sha256": "89154911ca8bf152b7d645e575007e21b5200f335b0c6b08bb5876846f8e7669"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/13-2KIgrcbrent.usfm",
+    "sha256": "835b6a7c6ba59c292cd37c322090ef1be020673cbb00af34d2c125571c47516c"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/26-LAMgrcbrent.usfm",
+    "sha256": "10f43972cb76bb04975864784e53a7d7e45f744596b02aa7273ef3c96e111765"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/05-NUMgrcbrent.usfm",
+    "sha256": "bf21677259596e10c934517f1e82c42a15f45e311c92fec88264aaa5c4e2b82b"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/12-1KIgrcbrent.usfm",
+    "sha256": "7c61dbbd7cf68a9d9102be7a72c7cd327503ba4c3d50e76492d60b8da7147bee"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/51-BELgrcbrent.usfm",
+    "sha256": "e76e64c4256fa415f5787a5a705e28d8e48fa0e61185bbb1d2251d58ff7230f3"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/21-PROgrcbrent.usfm",
+    "sha256": "f92a65739deece7130047a1b5c73a7b5c6efaf5d14551a270e1950046c0431de"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/27-EZKgrcbrent.usfm",
+    "sha256": "3b7eac8d4fc24c5ee4b8a226e7033f7e50a591e85408940be739a17795848fae"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/35-NAMgrcbrent.usfm",
+    "sha256": "11510fda89bff3cb0a46e7282fa8bf6d10128b6eac13e624b0570d2e194599ea"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/20-PSAgrcbrent.usfm",
+    "sha256": "b6d0c62250a13c12c340bba97d41a6896e4c945e70377305b68c5071dc3c29e4"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/25-JERgrcbrent.usfm",
+    "sha256": "4b5c9f43e1f3d04439d944875a88703120e6cb599a6d8c6c7ced464c432d3f7e"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/45-WISgrcbrent.usfm",
+    "sha256": "6220e02d761c5faf8d7ec25b65ada9456733775db7f9096a4474e041152093d3"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/33-JONgrcbrent.usfm",
+    "sha256": "d7fcfbe681f0bb6e50c505bc20786f378346ad1f39eafc5a65f00a60ae2ec8b5"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/10-1SAgrcbrent.usfm",
+    "sha256": "3c81adf45f65a325ed1fe8c3b813f1518e262d55a9f12155803b36c0910efbca"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/02-GENgrcbrent.usfm",
+    "sha256": "ca88d6a58ce9813390be40afad9f93b1b1756a1e010f1d5857d12209ffd30835"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/59-4MAgrcbrent.usfm",
+    "sha256": "370bbbcd862b1300985b7821bb9f905d47d2dfa6f4ee47ea38ce4612499f58cf"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/11-2SAgrcbrent.usfm",
+    "sha256": "6c1d62d3cf2d38ac4100e11ab21d4b9e85837f6b93d9318eb81107860cb5eadc"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/66-DAGgrcbrent.usfm",
+    "sha256": "1adeff5c0321cb906545755946b071554e1916e8e038b9cc7adb5135e4dbb9c7"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/40-MALgrcbrent.usfm",
+    "sha256": "ab7d7869bc12215eafd2f38d806524d61ca789c473895e8ff2d316d325a31a1b"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/32-OBAgrcbrent.usfm",
+    "sha256": "1e9e3fa6e5205c7c16edded615a04871d2930207e5d91e97a5be88c7bfcf45ef"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/29-HOSgrcbrent.usfm",
+    "sha256": "e5082c781de54640aa3cff9ec30debcd6cfd3eaca1052a00b18af28d4e9d0c8c"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/15-2CHgrcbrent.usfm",
+    "sha256": "93e9a0093df36b7e25df7a12c3a1ab5cdf9477a1e6147a014b456b9b47e1ce3c"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/57-3MAgrcbrent.usfm",
+    "sha256": "7062fa7ffcfe8da17566fa6ba41d6eb799a58e2406d454fadadc7f222ba291b9"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/24-ISAgrcbrent.usfm",
+    "sha256": "20ce3374bbc74b66a39b4c80ae91cf45066486d71be2a0e0ff0cb61492fdacf2"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/14-1CHgrcbrent.usfm",
+    "sha256": "8dac15df509a3421fa033046437a29f84f5f518c5309e66e48f181735227feea"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/36-HABgrcbrent.usfm",
+    "sha256": "6df326b51767fbe8b1d577f4c3183cc8aff5f82538081d82fcb765755ce75631"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/37-ZEPgrcbrent.usfm",
+    "sha256": "94111b6f3ee079810e487bf69f76bbfe2062f79fd32905e93ea638dba0b6b9d1"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/53-2MAgrcbrent.usfm",
+    "sha256": "315a027148398c7da4356aefba23e83ab6f2cdd541b4f580213cb6acc356fc19"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/23-SNGgrcbrent.usfm",
+    "sha256": "f7d889b5a2bbc3a9f6c002c6aaa599bd8571e100069c6fb2d5a5cf132aafd774"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/54-1ESgrcbrent.usfm",
+    "sha256": "c99aacb0ee01d4c3b9a26ec005e4c68c006ccc2de8bc139206fdeb9367558f38"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/09-RUTgrcbrent.usfm",
+    "sha256": "cb3e645635cdcf8165f2af9046d25585686c7ae5efd03b7eec3b357d48efe8f4"
+  },
+  {
+    "path": "data-work/greek/brenton-usfm/30-JOLgrcbrent.usfm",
+    "sha256": "6260b1b43c3e037c4bb5d7634369356d18a035c261c786856f1fbb489e61e835"
+  },
+  {
+    "path": "data-work/greek/morphgnt/61-Mt-morphgnt.txt",
+    "sha256": "95b360228bedd1c2d06655469111d3f028a4ce1d46939d440ed549feee8b73ec"
+  },
+  {
+    "path": "data-work/greek/morphgnt/62-Mk-morphgnt.txt",
+    "sha256": "4a2d2365cfe3e8d6c20b7c130c2c46363fa4459c3a6004992eba0a18231b183e"
+  },
+  {
+    "path": "data-work/greek/morphgnt/63-Lk-morphgnt.txt",
+    "sha256": "a6f10ccf27a905f21ecbec96c3c01f220c39dd37aae118022113a52dfeb7528e"
+  },
+  {
+    "path": "data-work/greek/morphgnt/64-Jn-morphgnt.txt",
+    "sha256": "1b1de3e48e3f3d212ba19c76e5b2f1749833f888f5b52513099ec13cc01b619c"
+  },
+  {
+    "path": "data-work/greek/morphgnt/65-Ac-morphgnt.txt",
+    "sha256": "04349afeba263d667698b37d39465d746530434b455fb6ac2941ec5c59fb85ca"
+  },
+  {
+    "path": "data-work/greek/morphgnt/66-Ro-morphgnt.txt",
+    "sha256": "364b3b57c70e731920c7fa8a61f09ecd53eed858f7f3590596066484d0638cc6"
+  },
+  {
+    "path": "data-work/greek/morphgnt/67-1Co-morphgnt.txt",
+    "sha256": "5233a5b099e2499baed34ec2d6f53ae44545d532a7e2fb12acafcf39ff6fdbf3"
+  },
+  {
+    "path": "data-work/greek/morphgnt/68-2Co-morphgnt.txt",
+    "sha256": "1742d5076780a5338a858f2d83e615c87b2412cbefa56a4b8e14aa2c0ce326c4"
+  },
+  {
+    "path": "data-work/greek/morphgnt/69-Ga-morphgnt.txt",
+    "sha256": "ec249897464e8e8992e4869645471d6f3372e7373ba3a5d429516946d8cffada"
+  },
+  {
+    "path": "data-work/greek/morphgnt/70-Eph-morphgnt.txt",
+    "sha256": "9f6444d3aff9791817c2ad84d8ff5b1c229d18a4e9ab07e5066ceb0068dee397"
+  },
+  {
+    "path": "data-work/greek/morphgnt/71-Php-morphgnt.txt",
+    "sha256": "6e6133fba46c164c16264c4d9563b30d5634effba5792419f8ed5d5ec08961a4"
+  },
+  {
+    "path": "data-work/greek/morphgnt/72-Col-morphgnt.txt",
+    "sha256": "21e18b4310ce953cd786f8466824f24795cb46ef149dc501a330d55a05f7346a"
+  },
+  {
+    "path": "data-work/greek/morphgnt/73-1Th-morphgnt.txt",
+    "sha256": "e322ec075748e81897dc0a2b87a821ee78e200f6ba833bbba07607e55a3c68d5"
+  },
+  {
+    "path": "data-work/greek/morphgnt/74-2Th-morphgnt.txt",
+    "sha256": "309ba3338e0ccf2219bea7ee49f1e63bbefc1edcceedc5527c79395fd6b0bc19"
+  },
+  {
+    "path": "data-work/greek/morphgnt/75-1Ti-morphgnt.txt",
+    "sha256": "b4a6a446d163b8b651ba11119bbc211b4e14cb12871b48df175adb88d4f9db97"
+  },
+  {
+    "path": "data-work/greek/morphgnt/76-2Ti-morphgnt.txt",
+    "sha256": "8af532322a0693ecb8d34b75c544c3b6a57e76e266be750d62d42bc07385376e"
+  },
+  {
+    "path": "data-work/greek/morphgnt/77-Tit-morphgnt.txt",
+    "sha256": "16e9204306d616795f53f8627ff6ea05a80f572d7a21ed23ac7df99c6e00324d"
+  },
+  {
+    "path": "data-work/greek/morphgnt/78-Phm-morphgnt.txt",
+    "sha256": "e302779406b5405e8ff82a0dc2ded5ab49951f0d6245fe86894100bd83c51e33"
+  },
+  {
+    "path": "data-work/greek/morphgnt/79-Heb-morphgnt.txt",
+    "sha256": "de7d5c7efe4cdb5e9023c8571c322c3b1a5a817de1d97c3275aef5e154b2756b"
+  },
+  {
+    "path": "data-work/greek/morphgnt/80-Jas-morphgnt.txt",
+    "sha256": "205d4cdbb4c89aabd51ebf599fcfa622001af6e64dcd4e5ad487298ee4b7a204"
+  },
+  {
+    "path": "data-work/greek/morphgnt/81-1Pe-morphgnt.txt",
+    "sha256": "7eeeecddae91a5d103576f629e4fa536fa2217381f4a83eaa904b63d81ffc0b8"
+  },
+  {
+    "path": "data-work/greek/morphgnt/82-2Pe-morphgnt.txt",
+    "sha256": "41c1bb93726bf66e46653bb369850f2e319869375f31746d120276dff73a310a"
+  },
+  {
+    "path": "data-work/greek/morphgnt/83-1Jn-morphgnt.txt",
+    "sha256": "99fb0d33100f9df25697e9b9ecaa04c599a277b5f2f65f8ed28e97902fed4df9"
+  },
+  {
+    "path": "data-work/greek/morphgnt/84-2Jn-morphgnt.txt",
+    "sha256": "bb90002d6b9bbbc43977a59c85ad04de873750b5e24187da064a319c2acd7fec"
+  },
+  {
+    "path": "data-work/greek/morphgnt/85-3Jn-morphgnt.txt",
+    "sha256": "a75df82d9007bb673e7d27bcb86681e011befc24cbaef1c658965803d7ae490a"
+  },
+  {
+    "path": "data-work/greek/morphgnt/86-Jud-morphgnt.txt",
+    "sha256": "93c64857b492812544f1c5903bb63b5ec63ee5f32f69dd4c02d9d9c84b84624d"
+  },
+  {
+    "path": "data-work/greek/morphgnt/87-Re-morphgnt.txt",
+    "sha256": "5386b17ab6e3a8a68478cb0f4644009f6ad5322f379327629407ffd46a0e6dd3"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-chronicles.resolved.jsonl",
+    "sha256": "1670fa9ed085623dc02b76e3c22a02ef89c1d1df82c567c0bfe4343c6b54bc90"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-esdras.resolved.jsonl",
+    "sha256": "345fd8290a0da7a7f042ff36081cdab8aa8174f32023cf668be7716e0a8ec2cd"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-kings.resolved.jsonl",
+    "sha256": "1e5e57c1f90f5f6ee5fce6356e97ac40cf68382ece6f2b5c8be8cf9c58ff162f"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-maccabees.resolved.jsonl",
+    "sha256": "ddc9b4d3f388c7bd9728e17442af59d485ed4743548330f02cae3f14781eabc9"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-samuel.resolved.jsonl",
+    "sha256": "5f19d931bc787703f55d12ddf8056078961573cf23903077d208a1d115421ba1"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-chronicles.resolved.jsonl",
+    "sha256": "1fb996d8a4a386ee7eb27b4fd7a76f10ddf16d1e2d95d619932de6fc3cc96bc5"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-esdras.resolved.jsonl",
+    "sha256": "5ad4b91015e9563db6afc60bfaf909e737b8ce6c783b61d5128d89f086a2385f"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-kings.resolved.jsonl",
+    "sha256": "ad6a1e02539d4e87d2b17f191b412bb06b4b8dd3b38bad01f46f48f731d12d62"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-maccabees.resolved.jsonl",
+    "sha256": "b172486e2cdd1bc9975e3a83b1a15e2e11bf8e750c0fc613ade81bd50b699690"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-samuel.resolved.jsonl",
+    "sha256": "e0964fc60fe48dd6dfe0fd6c7ca60747cbc06034024ec5ab498e2dcf520ba50d"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/3-maccabees.resolved.jsonl",
+    "sha256": "2e3a7faef3122c5a44c31956f3be0b8aedc356673bc608176768e09c571073a5"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/4-maccabees.resolved.jsonl",
+    "sha256": "991afdd38590d4a7a6ac0b25974572d8131fa3ed52b7e31c73e914150965bd68"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/amos.resolved.jsonl",
+    "sha256": "6fa77ead3af6b6a6a5c3baa1d7fcda4448a29e1f72795d03b4a17928a44a408c"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/baruch.resolved.jsonl",
+    "sha256": "7176a837a3635d1fbf11ccf07bfac5ccb354e57da94d59ac3da3532de3844a7d"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/bel-and-the-dragon-theodotion.resolved.jsonl",
+    "sha256": "a6f17e14c5c3c22b9ad9d1381e9bf01be3eea8f1284e37cf6ce1e3d36e621a0e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/bel-and-the-dragon.resolved.jsonl",
+    "sha256": "4630b21af63245e1fadf2d7e9e2056534ab2ee871c19f3878fe6655ebbfc93ae"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/daniel-theodotion.resolved.jsonl",
+    "sha256": "958e7e7c7f0db774be538bf14adf3f1c0236f580548fbeb30c344fbead312101"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/daniel.resolved.jsonl",
+    "sha256": "95f271fc1104993412b34da6461317ba53bf1c263da1023f741c83bd0c301156"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/deuteronomy.resolved.jsonl",
+    "sha256": "5d011d645c93aa7c43666103290b797970631a390654b501a797fbe2b48d6cee"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/ecclesiastes.resolved.jsonl",
+    "sha256": "2f3959a17268682f04453b5c7e460a2ad2f181fd73399677502d7f881b80503e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/esther-greek.resolved.jsonl",
+    "sha256": "19f9f1e209533736863136683d41533800c61cec635c1e86dd79cd66f96f9317"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/exodus.resolved.jsonl",
+    "sha256": "499b5b7a972488d4b27e24d6579f06eb8871461c650006ab52dc2c7108215d93"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/ezekiel.resolved.jsonl",
+    "sha256": "712787ac9d164e3ee055c5f4f4ab103ac9519eef8751f68b20fb463d61ebf255"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/genesis.resolved.jsonl",
+    "sha256": "a941136f90993197dd6c2d053c3c44c07bfc76b69ed7d0d41566216cfa181fd1"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/habakkuk.resolved.jsonl",
+    "sha256": "160f456d1b2ae0a9fc7da380bf36face39526bf637af7b3002ba40ce2fe4726e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/haggai.resolved.jsonl",
+    "sha256": "d163eb14eb7941cb4650a9a7ee3d7c1299701d89c5bbd331dffe766948da5701"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/hosea.resolved.jsonl",
+    "sha256": "deb8e88ebee04eb4b38ba7e37c277b705789c6b5c29e0aada3c18ec33fa3c366"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/isaiah.resolved.jsonl",
+    "sha256": "5c6c80d5eb9148c1e3c063b81f1a00c93c93801e44de03998a28ff75be3b58bc"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/jeremiah-lxx.resolved.jsonl",
+    "sha256": "2221a5944f3581d32c4dec9667f62390c00a2798d1c6e92264b981aeccee6072"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/job-lxx.resolved.jsonl",
+    "sha256": "86958787b1c773eb0c8dcaec27a97ad39f165cf9982dc423121861ba60edcb6f"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/joel.resolved.jsonl",
+    "sha256": "91c12058bba6e915469af69aac4c7277cf5fe37da1d14834b519fcbcdd3b3da7"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/jonah.resolved.jsonl",
+    "sha256": "c7ecae9f0c75b0a3882739b7a2906435cb9170f48a07898dd3b370b05b59b88c"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/joshua-vaticanus-b.resolved.jsonl",
+    "sha256": "3bbbee85e387eb01f09ac03db9b070a7947667d70b19b83a6ff4d35a7be81dd1"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/joshua.resolved.jsonl",
+    "sha256": "f785cde4a42cf5a73947a34e8d7988080c5581d646b1726b0acd38492ee28cc7"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/judges-vaticanus-b.resolved.jsonl",
+    "sha256": "e663424c17cc823e12d20fa3765b2882cd904b81088cf54e46c2f896e8d19b8e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/judges.resolved.jsonl",
+    "sha256": "eeb7717dc33e2be1b737815a4b74cb5a32faa2263773ce681d8637346f7d1634"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/judith.resolved.jsonl",
+    "sha256": "3fdc139b148b7332a9feb1050e669b05329f3b59617891ae1304a0a143669ab3"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/lamentations.resolved.jsonl",
+    "sha256": "bd2a9b4de1b9ca8610ffddd5ee621a2f8357692f43be2790746a2d2a68cc6148"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/letter-of-jeremiah.resolved.jsonl",
+    "sha256": "fc35db4bd44d4b73f22f0723a19bcd87afb10632239d8b8f0ba466b5f3c3086c"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/leviticus.resolved.jsonl",
+    "sha256": "686a300b8d48bb71d9d5a5929b2f064c7233a27b24a7525c1288f30c9423d3c6"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/malachi.resolved.jsonl",
+    "sha256": "3553388e6ab61e7f825228f8bcbfcc57107c0b7b3bdef2c9346d3deb067d9c40"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/micah.resolved.jsonl",
+    "sha256": "357d1e14da55481f6eb1335869ff02f34e4d74d2129b9b5754e0d55317403fb2"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/nahum.resolved.jsonl",
+    "sha256": "bf7be097555a0eb91a51023dfcf9d7e352e02a3459f10731931459a425da6293"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/numbers.resolved.jsonl",
+    "sha256": "17fc3e5a76146dbe4a208c83fe1fe9cf24eee21cdc9643a5bbb4470d65b349c6"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/obadiah.resolved.jsonl",
+    "sha256": "52f20f2408103bdaae22cf4cbb16ecd77a004e6cc4eed361ee4b3afc55a0bfa9"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/odes.resolved.jsonl",
+    "sha256": "052d320535ee1fbb6d062ed72656783c75e37cd873125780187494e36e24ac30"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/proverbs.resolved.jsonl",
+    "sha256": "a6dc71a261479ef38bc451df249757a753949147f79bdb436c102d583294aba1"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/psalms-lxx.resolved.jsonl",
+    "sha256": "016ec138966a84a3a9cd87d8e08ec48153fa0ddae1c2878c8f9450bf70f40015"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/psalms-of-solomon.resolved.jsonl",
+    "sha256": "1db4efa53d11d4edc057d43ec1df4849d2c7188dfbf340470311020b2ddc343e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/ruth.resolved.jsonl",
+    "sha256": "97919772b2e0a5fc58239dfda97da3d445fc2fbc3d542d53c28171ea2d1f4993"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/sirach.resolved.jsonl",
+    "sha256": "1fa201665a4e2e63b95f6683c8124ea937464f4c39667b2392d08042f71729ee"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/song-of-solomon.resolved.jsonl",
+    "sha256": "fc28b20da9f614edc29a49e6a3430953d9714b05e33b57eb6f7baebdc2eeb829"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/susanna-theodotion.resolved.jsonl",
+    "sha256": "c2fb1274462b9d108f1f669d36f82ae42716c12a9047d4af6b5516097b679766"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/susanna.resolved.jsonl",
+    "sha256": "ba98122720be6c471b2243945345399a7523a25b8470042810093e0d77fab632"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/tobit-sinaiticus.resolved.jsonl",
+    "sha256": "d15332bb7c83b0c7b9927ce8a8914817eb5fb9e49521da9a891857142fc092a1"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/tobit.resolved.jsonl",
+    "sha256": "47449ced82181815d6d0410838bd11c0f248457742b4f91e439a03b6464846ac"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/wisdom.resolved.jsonl",
+    "sha256": "46d4a4ba1522c90bb4c22073e6d18e662d4c1958b3d656725433165c7305629b"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/zechariah.resolved.jsonl",
+    "sha256": "4c5beb5409cb3fd087cf37fea38f7f15900c4a1b51cf967070a757b103cdf87d"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/zephaniah.resolved.jsonl",
+    "sha256": "2b0232b2ed4360d7f77fa8ed1066c5032370af1d817301ac27fef889f8222fc3"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-chronicles.worklist.jsonl",
+    "sha256": "d5f11fa4ced402fe8a6e4f6e66b5ff2d3ce0094f92ff883d262cd43d304995a0"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-esdras.worklist.jsonl",
+    "sha256": "89cac0207fa973b08bc9c4aa992e3f4c56502691eb8b1c0cb08af5cee77669ff"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-kings.worklist.jsonl",
+    "sha256": "db4a6cb046dd88b4e59587b7789dd2f46c9e0c01065f0bd22a1523ef70a80933"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-maccabees.worklist.jsonl",
+    "sha256": "d2dd5fadc9ef87c89b4947eee5df0ba4ee5e251b085db4b9f449b75551ac63f3"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/1-samuel.worklist.jsonl",
+    "sha256": "7081673796249a7f5cf9eba10380f257d90eeb482970d484d845dcabee49cfe5"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-chronicles.worklist.jsonl",
+    "sha256": "2230b6c28158f1eeb0c1d0b39d5f65bf013cb2664a9868cda19934742c85cfa3"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-esdras.worklist.jsonl",
+    "sha256": "165e66877a3f22ded33f1b20ed507799f5466fe0feec2436429d2b684c0df250"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-kings.worklist.jsonl",
+    "sha256": "03cb407c5ab8d5deb5909e6115aa2cb55cdafe432a7372a39fb31e358e68538d"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-maccabees.worklist.jsonl",
+    "sha256": "deabcf337c9284277c72f93c8221e2489478c6e9665c03a6691f38ba43ec2987"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/2-samuel.worklist.jsonl",
+    "sha256": "2026e9f3aaaeab76679f028afc3dc59e4faf3b238120e11958431e3856ecc825"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/3-maccabees.worklist.jsonl",
+    "sha256": "41e1357144f16dfce9c79b997d54e148d7fc24b2c87e4714ea61448c27f1dfb4"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/4-maccabees.worklist.jsonl",
+    "sha256": "f11458f5decb0f5ed7116bec8368ad35008ddf46f86c5fe26e60ad3495d99ba7"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/amos.worklist.jsonl",
+    "sha256": "9b2d4ddb5375ea2ce8cb01a77fcdbf6fb8a97f5c0060b5657cb060ae5406d8e0"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/baruch.worklist.jsonl",
+    "sha256": "043c37918ac18685e24400c3703d118e41343aed3f377fa2555c07881d108311"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/bel-and-the-dragon-theodotion.worklist.jsonl",
+    "sha256": "a63e8c40c7865bcedb4fbe7f55ec1f37bb4c345d3efe232514f82292e7566b1c"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/bel-and-the-dragon.worklist.jsonl",
+    "sha256": "129eaca966da1d34283fc68ca2856f14a35cdc4e557cd136899d81f57c83c3d0"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/daniel-theodotion.worklist.jsonl",
+    "sha256": "f0570a9dfc43402c24b29cf013efb38d37ce2b4f557c605c7a91a1e45af12ec5"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/daniel.worklist.jsonl",
+    "sha256": "e32472c369fbc1aab191c6f3cca9797164c7ac463afc1d44a74a3369b0d6b929"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/deuteronomy.worklist.jsonl",
+    "sha256": "f84457a43170914baf682e8c270e9f9a7b3c20cb756d268549cf9476739ba66c"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/ecclesiastes.worklist.jsonl",
+    "sha256": "48f2ff0465eed1ca3093411827fd331302555d62d9b4a82ca6b85238183d4006"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/esther-greek.worklist.jsonl",
+    "sha256": "1423099c8d77b940ccd01ad99a39958650205693576efed2607fb2b7125b78a4"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/exodus.worklist.jsonl",
+    "sha256": "5e1272952abe48b64ed00b293064aa880b3c7a077b127b603c4d964ff38288e9"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/ezekiel.worklist.jsonl",
+    "sha256": "29b4e06a14ccda4f6db0051e5c3b8cbd8fcc428b4864490007ad83fc71223dd5"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/genesis.worklist.jsonl",
+    "sha256": "e2948c078941bdef9a1ec12fad17e1942b3643f7a14a8c7c25ba33b8d2cc6cf4"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/habakkuk.worklist.jsonl",
+    "sha256": "ccdc4c2114737fee0c2d7ceefdb3d96c91de4d6d897bd5e00538a9ca687e69ad"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/haggai.worklist.jsonl",
+    "sha256": "c61db674b154b979dc4f6defed45a0c4fabc1333a0838cf871a6eba26b6a79d1"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/hosea.worklist.jsonl",
+    "sha256": "b2c2e009302327798e3fb24d810a02bc3a294e4fa5e0f884536a3cc7b54b0c81"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/isaiah.worklist.jsonl",
+    "sha256": "eb95aefc9524bc7c88d70000a3f2215045c65653dc5868cbcd6bfda4d87de810"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/jeremiah-lxx.worklist.jsonl",
+    "sha256": "113f9a887145782bc965c165fe263c0522e8b21f511d7f55f24f83cf7c9e16f8"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/job-lxx.worklist.jsonl",
+    "sha256": "6f249501e5becc52477e73642e11ef67b7581794ea894098d44da4e6511e9f16"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/joel.worklist.jsonl",
+    "sha256": "4eb7dfa4cd1ba8f0171ca0964d8628a031d239e2133d4674be018ab9bfbcc549"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/jonah.worklist.jsonl",
+    "sha256": "2317433a4e5fd76628b6f2598bb239c82d8ce4f12837c91fa13eebcbc3677dec"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/joshua-vaticanus-b.worklist.jsonl",
+    "sha256": "7e6434ebf8da93c2c41dbf0ea6ce4eb5cf8efc7174f626fd53ffc8112be48fa8"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/joshua.worklist.jsonl",
+    "sha256": "a05a8b34157f68e09b358bc10befc7c8fc0c5fe54a54b5b71ffc13e9b093b90c"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/judges-vaticanus-b.worklist.jsonl",
+    "sha256": "07b5c65b3ec343b46dec55bcbf1c246c2a2ce59d8d6ec6d143518af9b2bd6ed8"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/judges.worklist.jsonl",
+    "sha256": "b940a276e4578e07ef817094fbdcdd13b04dd53f989a1464fc718815cd138a1e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/judith.worklist.jsonl",
+    "sha256": "70f4797b17f0117a1fc252406bedefee058a1b4b6dbcfb497832400b8d7561e3"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/lamentations.worklist.jsonl",
+    "sha256": "940bbbe7f057fb3c46a8ca3b4dee6864fd322aaef816100d4f5fa02721b510de"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/letter-of-jeremiah.worklist.jsonl",
+    "sha256": "3289b3785e284c016d9c8c561f3d4d3dc1275d6ff4e129ef226af7f4ad19a2e7"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/leviticus.worklist.jsonl",
+    "sha256": "246879159020487a1663d8b6050ba90c0642875fc6ca9c9aee05f19f54877e61"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/malachi.worklist.jsonl",
+    "sha256": "50d969ca76afeb7c5bd46b553d959ec3bcfa8f14dd1aa418414b5e6e5e342029"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/micah.worklist.jsonl",
+    "sha256": "db78cd9f1a8a5c301553fab6edb6a0eed7fa67ff38ab9a19e60f4aaeb77d41f1"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/nahum.worklist.jsonl",
+    "sha256": "fc9c19f263f2b6666cc0c7dc42c3430e599aed3dcd1e2b601a9188da2ed8507f"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/numbers.worklist.jsonl",
+    "sha256": "dd1507639ece348e338b8ac9c67768a69273fcdd07574451132b223368ac603e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/obadiah.worklist.jsonl",
+    "sha256": "5cc16dce84ee967cba46c1a71810ca1010593fa6771b4de6c70db0f217298cb2"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/odes.worklist.jsonl",
+    "sha256": "86e51a877f33b8770ccf4114be10356d49fa7585176c88cd2d1047875f2a12c7"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/proverbs.worklist.jsonl",
+    "sha256": "551f0eb0ab87df1f6f006f0b8ff6f5cc6eb313a884c9b0cd40c0bb0dd1351322"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/psalms-lxx.worklist.jsonl",
+    "sha256": "1361cdf93c3fc2746d5450621b5e3012aec84bc19981304c0f5e72829dacc9de"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/psalms-of-solomon.worklist.jsonl",
+    "sha256": "6f0aaf1d154df40418d7b5aaa287fa489e85d3ee3f2cf11c2e0cdb313ecaa09e"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/ruth.worklist.jsonl",
+    "sha256": "19053a8110d59f16380993f35d7225653f75707edb9c5e915f78b8f4563154f8"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/sirach.worklist.jsonl",
+    "sha256": "934c69f7963ec7f749e92dd5b7b0a99b52ed34ed909d4bd862fc0f6a981294f8"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/song-of-solomon.worklist.jsonl",
+    "sha256": "598f39011fec311b4356b364a06634bc3e811269663a6c83e82793db0ad6f6e2"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/susanna-theodotion.worklist.jsonl",
+    "sha256": "da81badb861dddecc7ec06f98012563b305e9910313972f5e70d15423993ba7f"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/susanna.worklist.jsonl",
+    "sha256": "e60e786a57dd39bbe5a072518bbfc5eb8a8f7ab895951c07e87f5d13cf137646"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/tobit-sinaiticus.worklist.jsonl",
+    "sha256": "ff279b1e1427badac98427ecfdac846ae4b5c71f36d6c5b61506062cfc52d171"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/tobit.worklist.jsonl",
+    "sha256": "afd583e34ea56d33c164feb067f2c564f7cda0b09275af4d3ea6685cbb98c21d"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/wisdom.worklist.jsonl",
+    "sha256": "655e3fbee170309dae01ee2f085f4385cfefe6824a977f8c22e57a2ee669378b"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/zechariah.worklist.jsonl",
+    "sha256": "ed9eb0f125e7f43f6b0d39a968dbea6606c5bc2b499918cc2fac81e580e6d46c"
+  },
+  {
+    "path": "data-work/greek/lxx-morph/db/seeds/lxx_morph/zephaniah.worklist.jsonl",
+    "sha256": "e0307e3dc035fa5721f1fa064015560e4d827706921e054a3046ae7223adfa4c"
+  }
+]

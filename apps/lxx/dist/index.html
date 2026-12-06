@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7f6">
+  <meta name="description" content="Read the Greek Septuagint with Brenton’s English translation, verse bookmarks, and same-screen word meanings and grammar.">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="preload" href="./assets/fonts/gentium-plus.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=portable1">
+  <script>try{const p=JSON.parse(localStorage.getItem('septuaginta:preferences')||'{}');if(p.theme==='dark'||(!p.theme&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.dataset.theme='dark';}catch{}</script>
+  <title>Septuaginta · Septuagint Reader</title>
+</head>
+<body>
+  <a class="skip-link" href="#reading">Skip to the text</a>
+  <header class="app-header">
+    <a class="brand" href="#gen/1" aria-label="Septuaginta home"><span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 25V8M16 8C12 5 7 5 3 6v18c5-1 9 0 13 3 4-3 8-4 13-3V6c-4-1-9-1-13 2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M7 11c2 0 4 .5 6 1.5M7 16c2 0 4 .5 6 1.5M20 12.5c2-1 4-1.5 6-1.5M20 17.5c2-1 4-1.5 6-1.5" stroke="currentColor" stroke-width="1.2"/></svg></span><span>Septuaginta<span class="brand-subtitle">SEPTUAGINT READER</span></span></a>
+    <div class="header-right"><span class="header-note">Read. Notice. Understand.</span><button id="theme-toggle" class="icon-button" aria-label="Switch to dark theme" title="Change theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.5 14.1A8.8 8.8 0 0 1 9.9 3.5a8.8 8.8 0 1 0 10.6 10.6Z"/></svg></button><button id="settings-toggle" class="icon-button" aria-label="Reading preferences" aria-expanded="false" aria-controls="preferences"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h16M4 17h16"/><circle cx="9" cy="7" r="3" fill="var(--surface)"/><circle cx="15" cy="17" r="3" fill="var(--surface)"/></svg></button></div>
+  </header>
+  <div class="workspace">
+    <aside class="library" id="library" aria-label="Bible library">
+      <div class="library-heading"><h2>Your library</h2><span class="library-count">Septuagint</span></div>
+      <div class="library-tabs" role="tablist" aria-label="Library views"><button class="active" id="books-tab" role="tab" aria-selected="true" aria-controls="book-list">Books</button><button id="saved-tab" role="tab" aria-selected="false" aria-controls="saved-list">Bookmarks <span id="saved-count">0</span></button></div>
+      <div class="book-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input type="search" id="book-search" placeholder="Find a book…" aria-label="Find a book" autocomplete="off"></div>
+      <nav id="book-list" aria-label="Books of the Septuagint"><p class="loading-label">Opening the library…</p></nav>
+      <div id="saved-list" hidden></div>
+      <section id="bookmark-transfer" class="bookmark-transfer" aria-label="Transfer bookmarks" hidden></section>
+      <div class="library-footer"><span class="greek library-greek" lang="grc" dir="ltr">Ἡ Παλαιὰ Διαθήκη</span><span>The Greek Old Testament</span><button class="text-button" id="source-link">About the texts</button></div>
+    </aside>
+    <main class="reader-main" id="reading" tabindex="-1">
+      <div class="reader-toolbar">
+        <button id="library-toggle" class="compact-button mobile-library" aria-controls="library" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h4v16H4zM10 4h4v16h-4zM16 5l4-1 4 15-4 1z"/></svg>Books</button>
+        <div class="breadcrumb"><span id="section-label">Pentateuch</span><span class="breadcrumb-slash">/</span><span id="book-label">Genesis</span></div>
+        <div class="chapter-controls"><button id="prev-chapter" class="icon-button small" aria-label="Previous chapter" title="Previous chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m14 7-5 5 5 5"/></svg></button><label class="select-wrap"><span class="sr-only">Chapter</span><select id="chapter-select" aria-label="Chapter"><option>Chapter 1</option></select></label><button id="next-chapter" class="icon-button small" aria-label="Next chapter" title="Next chapter"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m10 7 5 5-5 5"/></svg></button></div>
+      </div>
+      <section id="preferences" class="preferences" hidden aria-label="Reading preferences">
+        <div class="preference-title"><h2>Make it yours</h2><button id="close-preferences" class="icon-button small" aria-label="Close preferences">×</button></div>
+        <div class="preference-grid"><label class="font-control">Greek size <span><button id="font-smaller" aria-label="Smaller Greek text">A−</button><output id="font-size-value">32</output><button id="font-larger" aria-label="Larger Greek text">A+</button></span></label><label class="switch-label">Brenton<input id="show-english" type="checkbox" checked><span class="switch"></span></label></div>
+        <p class="preferences-note">Your place and preferences are remembered on this device.</p>
+      </section>
+      <div class="reading-content">
+        <a class="all-readers-link" href="../" aria-label="Open all Bible readers">All readers</a>
+        <section class="chapter-heading"><div class="chapter-eyebrow" id="chapter-eyebrow">THE GREEK OLD TESTAMENT</div><div class="chapter-title-row"><h1 id="chapter-title">Genesis 1</h1><span class="greek chapter-greek-title" id="chapter-greek-title" dir="ltr" lang="grc">Γένεσις</span></div><div class="chapter-description"><span id="chapter-meta">Greek Septuagint · Brenton</span><button class="bookmark-button" id="bookmark" aria-label="Bookmark this chapter" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 4h12v17l-6-4-6 4V4Z"/></svg><span>Bookmark chapter</span></button></div><p id="book-edition-note" class="book-edition-note" hidden></p></section>
+        <div class="edition-banner"><span class="edition-identity"><span class="edition-greek greek" lang="grc">λόγος</span><span><strong>The Septuagint, word by word.</strong><small>Brenton’s Greek edition · English translation</small></span></span><button id="edition-help" class="icon-button legend-help" aria-label="About the Greek and Brenton texts">?</button></div>
+        <div class="verse-tools"><span class="tap-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 13V5a2 2 0 0 1 4 0v7l1-1a2 2 0 0 1 3 0l2 3-2 7h-7l-5-7a2 2 0 0 1 3-2l1 1Z"/></svg>Tap a Greek word to explore it</span><label class="verse-jump"><span>Verse</span><select id="verse-select" aria-label="Jump to verse"><option value="1">1</option></select></label></div>
+        <div id="verses" aria-live="polite" aria-busy="true"><div class="reader-loading"><span class="loading-circle"></span><p>Opening the text…</p></div></div>
+        <div id="chapter-end" class="chapter-end" hidden><div class="chapter-end-rule"></div><span class="greek chapter-end-mark" lang="grc">✧</span><div class="chapter-end-rule"></div></div>
+        <nav class="bottom-nav" aria-label="Chapter navigation"><button id="bottom-prev" class="compact-button">Previous chapter</button><span id="bottom-chapter">Genesis 1</span><button id="bottom-next" class="compact-button primary">Next chapter</button></nav>
+        <details id="about" class="about-texts"><summary>About the Septuagint &amp; Brenton</summary><div class="about-content"><h3>The Greek Old Testament, read together</h3><p>The Greek text is <a href="https://ebible.org/details.php?id=grcbrent" target="_blank" rel="noopener">Brenton’s Septuagint</a>. The English is <a href="https://ebible.org/eng-Brenton/copyright.htm" target="_blank" rel="noopener">Sir Lancelot Charles Lee Brenton’s translation</a>, in eBible.org’s edition with its documented errata corrections. Both texts are public domain. Accents, breathings, and the additional books in these source editions are retained.</p><p>The reader follows the source’s Septuagint order and references. Some books have different names or numbering from a Hebrew Bible. Lettered verse labels keep additions and prologues individually addressable; source notes explain these where needed. A source passage is never silently replaced by a different English translation.</p><h3>Word study</h3><p>Tap a Greek word for its dictionary form, meanings, and available grammatical analysis. Dictionary senses come from the public-domain Dodson lexicon and the <a href="https://github.com/PerseusDL/lexica" target="_blank" rel="noopener">Perseus Digital Library’s Liddell–Scott–Jones Greek–English Lexicon</a>. They describe a word’s lexical senses, rather than generating a translation for its exact context.</p><p id="grammar-source-note">Grammar uses matching word forms attested in MorphGNT and independent Perseus Morpheus analyses preserved in Open Scriptorium’s openly licensed working data. These are form-based possibilities, not a scholarly disambiguation of every Septuagint occurrence. Where more than one parse fits a spelling, all available alternatives remain visible. Limited source hints and unmatched forms are labeled separately.</p><p>Greek dictionary forms are lemmas. The panel shows part of speech, case, number, gender, person, tense, voice, and mood wherever available, with explanations of the terminology. Romanized spellings are transliterations, not a prescribed pronunciation.</p><h3>Credits &amp; licenses</h3><p>Brenton Greek and English: public domain. Dodson lexicon: public domain / CC0. LSJ digital text: Perseus Digital Library, CC BY-SA 4.0. MorphGNT analysis: CC BY-SA 3.0. Independent Morpheus working data: Open Scriptorium, CC BY 4.0. Typography: Gentium Plus, Inter, and Source Serif 4 under the SIL Open Font License. <a href="./data/credits.json" target="_blank" rel="noopener">Full source, analysis, and license details</a>.</p><p id="coverage-note"></p><p class="about-version">Septuaginta · A companion to <a href="../hebrew/">Miqra</a> and <a href="../new-testament/">Koine</a>.</p></div></details>
+      </div>
+    </main>
+    <aside class="word-panel" id="word-panel" aria-label="Word study">
+      <div class="word-panel-heading"><div><span class="panel-spark" aria-hidden="true">✧</span><h2>Word study</h2></div><button class="icon-button small" id="close-word" aria-label="Close word study" hidden>×</button></div>
+      <div id="word-content" aria-live="polite"><div class="word-empty"><div class="word-empty-glyph greek" lang="grc">Ω</div><h3>Every word has a story.</h3><p>Select a Greek word to see its meaning, dictionary form, and grammatical parsing.</p><div class="word-empty-divider"></div><div class="word-feature"><span>01</span><div><strong>Meaning</strong><p>Dictionary form & definition</p></div></div><div class="word-feature"><span>02</span><div><strong>Grammar</strong><p>Part of speech & parsing</p></div></div><div class="word-feature"><span>03</span><div><strong>Dictionary form</strong><p>The lemma behind the inflected word</p></div></div><p class="word-empty-foot">All here, without leaving the page.</p></div></div>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script type="module" src="./app.js?v=portable1"></script>
+</body>
+</html>

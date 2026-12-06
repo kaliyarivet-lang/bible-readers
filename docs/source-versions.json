@@ -1,0 +1,11 @@
+{
+  "hebrew": {
+    "source_commit": "7a5c6530b4a989048fa27f0579a413f10769ed2c"
+  },
+  "new-testament": {
+    "source_commit": "248c6b0358e15d01340e9c747bd784f05cdd56cd"
+  },
+  "lxx": {
+    "source_commit": "f062efb377ab35459ee26fd1a4a45ce86b2db27a"
+  }
+}

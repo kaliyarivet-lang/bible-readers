@@ -1,0 +1,29 @@
+{
+  "greek": {
+    "name": "Brenton Greek Septuagint",
+    "license": "Public domain",
+    "copyrightUrl": "https://ebible.org/grcbrent/copyright.htm",
+    "url": "https://harmony.cx/Scriptures/grcbrent_usfm.zip",
+    "filename": "grcbrent_usfm.zip",
+    "sha256": "9de434f4922f85a475276e4754f6d114dee0f3bf5323d90dcd559a1f8286e9a4"
+  },
+  "morphgnt": {
+    "name": "MorphGNT: SBLGNT Edition6.12",
+    "license": "CC BY-SA3.0",
+    "url": "https://codeload.github.com/morphgnt/sblgnt/zip/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+    "commit": "aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d",
+    "filename": "morphgnt-sblgnt.zip",
+    "sha256": "1d5716fddff0a7f83abe1f076ea00321e19e774f196776c7257a81d7a507922c"
+  },
+  "morpheusArchive": {
+    "name": "Open Scriptorium raw Morpheus intermediates",
+    "license": "CC BY4.0",
+    "url": "https://git.sr.ht/~sethkush/lxx-morph",
+    "commit": "0a23df295de5e5710724c8b6e84edf99e89348aa",
+    "usedPatterns": [
+      "db/seeds/lxx_morph/*.worklist.jsonl",
+      "db/seeds/lxx_morph/*.resolved.jsonl"
+    ],
+    "excluded": "All finalized book JSON, automatic disambiguation, correction batches, CATSS overlays and scripture text are excluded."
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "allFourScriptsPassed": true,
+  "cleanDownloadBuildAlignValidatePassed": true,
+  "activeEnglishJsonUnchanged": true,
+  "activeFilesVerified": 104,
+  "historicalArchiveRequired": false,
+  "alternateNehemiahFileRequired": false,
+  "currentArchiveSha256": "19ea0ae9e48118d60b9d4e352df737d33de7694c069111eda18906a11895ed1c",
+  "scripts": [
+    "english_fetch.py",
+    "english_build.py",
+    "english_align.py",
+    "english_validate.py"
+  ],
+  "sourceBooks": 52,
+  "alignedRows": 28618,
+  "sourceNotes": 2746
+}

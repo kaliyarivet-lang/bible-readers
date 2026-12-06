@@ -1,0 +1,254 @@
+[
+  {
+    "file": "lsj-raw/lsj-readme.md",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/README.md",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "d58b026368925f2fb11dce70a51022efe224a09fb4902e44c740496a4db67a91",
+    "bytes": 446
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng1.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng1.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "96c89b299bd3a81ee8707bd7092e42878d172b3f301da0adfa41d8d09dfbfde9",
+    "bytes": 42924010
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng10.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng10.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "51e496289761bab5fb0c4346eded476f12266ce203a30ed2d0fb7500193a9a81",
+    "bytes": 4600809
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng11.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng11.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "aefc985475f565798afc59ead25d6afa7175dfbc2ab858ef26cc0f3742b84809",
+    "bytes": 23622707
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng12.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng12.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "6f58010f38711cdcd2812ec9baaedc6d51f2cc39adb24ae9941371c0f2cc2543",
+    "bytes": 6753569
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng13.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng13.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "983c54dbb094763cb2b92a130656fdd73454b9e85bcfbd121c578c7f4795d58c",
+    "bytes": 12285945
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng14.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng14.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "8190b1823958783f4820fa7dbeef590cb7f46a50f366473d3008778dfd260c3c",
+    "bytes": 4142602
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng15.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng15.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "a5f8cc41fe8a05ad3dc45e105e647f20cadebd46ca5250256fe79913746eedb0",
+    "bytes": 923195
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng16.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng16.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "492ce0d174267544388f4938324a4137f21a8d7ae86e5d28dec5beaf1a496b7e",
+    "bytes": 12280021
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng17.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng17.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "4c02d9b465e684d4d83286c80049492e7c5e81250e3ed8e6b1ca1d3fb21a6dc5",
+    "bytes": 38222361
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng18.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng18.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "72f346e95bf9cb334d119103ff1cab89e39b0bb2fae1364de51428ac8655f727",
+    "bytes": 677033
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng19.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng19.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "867386bbb250dc127d73ba105a92fd3a2115a94702ec3c1ffdea575c77bdca57",
+    "bytes": 670625
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng2.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng2.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "e711d36e733f6c199afb84819e86ea0f607b92cbaea4ee8a915e77ebc4662ced",
+    "bytes": 5015362
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng20.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng20.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "b39478b6c607db3750ab71e5c4dc4ff40b688cac3d966f4afe62d5ec281e142b",
+    "bytes": 2250426
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng21.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng21.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "21e5b7e46964192e520c90a177b2dc5c7893e524afce356ccbf9054d43d03189",
+    "bytes": 22839429
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng22.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng22.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "953b6c398e460cd633be2fefc144e17399a3a9f111d3388d032023227380149b",
+    "bytes": 11627384
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng23.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng23.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "36ad46cab32dc131619a902d959893a407f1fcfc743c7e129ea9aee6fbde6597",
+    "bytes": 9108198
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng24.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng24.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "6d3d8c83110b0a3b94c97cf2f9ddf8ced87a6d740a312de2b8a21a3b224677c7",
+    "bytes": 8185812
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng25.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng25.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "5ba38f1e6f5886af6ee236028d6aee8e910aec89cb66954ae719a05a6866111d",
+    "bytes": 6534845
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng26.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng26.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "174f544c0afed660fb0aebf7457da4d78a26889b8d40922533473bdf0a6b5c9e",
+    "bytes": 1597122
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng27.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng27.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "23bea40e1fe0484c39df438112c9cf728df29f3c97d9c465f1b1aaa194840ab6",
+    "bytes": 1657086
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng3.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng3.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "2853d7882df86225df5824e63b579f1ac84f72a89f2ae75961a77a443b4958fa",
+    "bytes": 4183229
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng4.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng4.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "dbe9a65694887bac4e99c41155e48926ab4b840157ce955479642925bdfc029b",
+    "bytes": 14589047
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng5.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng5.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "ea63fc316565059bc05c338f369f72b1366dc464e3b3d761e1f9ad447416eb3f",
+    "bytes": 40083320
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng6.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng6.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "ce0111eb40d9b9d720e59e0d6caaa97b3386ff72f46b195d7a238756d1348479",
+    "bytes": 16114
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng7.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng7.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "5340dd231acf6bc79d134e57def4c459c71ed9afbcd0ef3ad4457ebcab164c17",
+    "bytes": 1233933
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng8.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng8.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "94ea07a228bb7a25f1d2cf93fe0f3fa4b72e6b17553fca069ad06ae5bb78f518",
+    "bytes": 2872655
+  },
+  {
+    "file": "lsj-raw/grc.lsj.perseus-eng9.xml",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/CTS_XML_TEI/perseus/pdllex/grc/lsj/grc.lsj.perseus-eng9.xml",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "7f274c8dce5f6837c55f3f3db5c8e86c84c70c42631bb07b761b196d5c0d4f86",
+    "bytes": 4732105
+  },
+  {
+    "file": "lsj-raw/perseus-readme.md",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/README.md",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "11f2e61a2514e75979798e42e75a449d8cf189340ebd0eeacc95235c3c352635",
+    "bytes": 705
+  },
+  {
+    "file": "lsj-raw/perseus-license.md",
+    "url": "https://raw.githubusercontent.com/PerseusDL/lexica/1c34cdf756c63cf37db61bd366d733431dbd7aa0/license.md",
+    "commit": "1c34cdf756c63cf37db61bd366d733431dbd7aa0",
+    "sha256": "ccf0e8ce183761bf82700126cc45a4e907b2cede024e65e3fef5c2338b9b7063",
+    "bytes": 18625
+  },
+  {
+    "file": "dodson.xml",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/dodson.xml",
+    "sha256": "39c6cb8053ef0adeffac7bbec1d1bc4f96c69424f8e6668f19b4244d3f234639"
+  },
+  {
+    "file": "dodson-license.txt",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/LICENSE",
+    "sha256": "5537d4d10b76b81b6e8dfd8b644480a4b1efa332fbb0cdb61126c5be781ef7b4"
+  },
+  {
+    "file": "dodson-readme.md",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/README.md",
+    "sha256": "eada5184215fba69ddd420438e55690fb4ca0c14fdaa1f04a3f6c555b045e839"
+  },
+  {
+    "file": "dodson-provenance.txt",
+    "repo": "biblicalhumanities/Dodson-Greek-Lexicon",
+    "commit": "74f70358d4acfaf2f980bf2feb58ab7115cbbcbc",
+    "url": "https://raw.githubusercontent.com/biblicalhumanities/Dodson-Greek-Lexicon/74f70358d4acfaf2f980bf2feb58ab7115cbbcbc/README-ulrikp.txt",
+    "sha256": "2eea57fcefa555081d2834cdef44af5a1d000d90eb9ba0d58f4e1fe99c305d2c"
+  },
+  {
+    "file": "morph-lexemes.yaml",
+    "repo": "morphgnt/morphological-lexicon",
+    "commit": "0dca2af89f413cbb24f617ddbdc347e9d798ddf3",
+    "url": "https://raw.githubusercontent.com/morphgnt/morphological-lexicon/0dca2af89f413cbb24f617ddbdc347e9d798ddf3/lexemes.yaml",
+    "sha256": "16e8c79e1cfd57bde6d2917e7cc9e1f173bac92d11eac2cdb06ef0dcc7dab0c8"
+  },
+  {
+    "file": "morph-lexemes-readme.md",
+    "repo": "morphgnt/morphological-lexicon",
+    "commit": "0dca2af89f413cbb24f617ddbdc347e9d798ddf3",
+    "url": "https://raw.githubusercontent.com/morphgnt/morphological-lexicon/0dca2af89f413cbb24f617ddbdc347e9d798ddf3/README.md",
+    "sha256": "01a35c4734ead7d3b09dd8d9b37a311a11f891f93181857a83773d73fb308c46"
+  }
+]

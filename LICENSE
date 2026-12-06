@@ -1,0 +1,51 @@
+MIT License
+
+Copyright (c) 2026 Miqra reader contributors
+Copyright (c) 2026 Koine New Testament reader contributors
+Copyright (c) 2026 Septuaginta reader contributors
+Copyright (c) 2026 Bible Readers collection contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Scope of this application-code license
+--------------------------------------
+
+This MIT license covers original application code, the collection homepage,
+and the portability and bookmark-transfer code introduced in this package.
+It does not relicense the included Bible texts, dictionaries, morphological
+annotations, source mappings, fonts, or third-party source material.
+
+Those components retain their respective licenses and attribution
+requirements. The original application LICENSE files remain under apps/.
+Full source credits and notices are included with each reader:
+
+  apps/hebrew/dist/data/credits.json
+  apps/hebrew/dist/licenses/
+  apps/new-testament/dist/data/credits.json
+  apps/new-testament/dist/licenses/
+  apps/lxx/dist/data/credits.json
+  apps/lxx/dist/licenses/
+
+The Hebrew Miqra Frank font derivative retains GPL v2 terms with its
+font-embedding exception. Its source and modification files are included at:
+
+  apps/hebrew/dist/assets/font-source/miqra-frank-source.zip
+
+Other font licenses and data-license notices remain in the corresponding
+reader's distribution. Keep those notices with any redistribution.

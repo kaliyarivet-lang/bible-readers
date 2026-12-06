@@ -1,0 +1,727 @@
+{
+  "counts": {
+    "adjustedRows": 149,
+    "books": 27,
+    "chapters": 260,
+    "alignedRows": 7957,
+    "sourceVerses": 7949,
+    "sourceNotes": 409,
+    "englishOnlyRows": 30
+  },
+  "books": [
+    {
+      "book": "Matthew",
+      "id": "matthew",
+      "sourceVerses": 1070,
+      "alignedRows": 1071,
+      "greekVerses": 1068,
+      "sourceTextSha256": "b597a8ccc41169c622f84f4d079bf3a67f6b1faae6629fe38deaffa473e544e8",
+      "alignedTextSha256": "b597a8ccc41169c622f84f4d079bf3a67f6b1faae6629fe38deaffa473e544e8",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Mark",
+      "id": "mark",
+      "sourceVerses": 677,
+      "alignedRows": 678,
+      "greekVerses": 673,
+      "sourceTextSha256": "fd176226ec4e7c99d6c2e75af849f0766985d382b5a4c27fcdc929c138a670fb",
+      "alignedTextSha256": "fd176226ec4e7c99d6c2e75af849f0766985d382b5a4c27fcdc929c138a670fb",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Luke",
+      "id": "luke",
+      "sourceVerses": 1151,
+      "alignedRows": 1151,
+      "greekVerses": 1149,
+      "sourceTextSha256": "3d5f37554e8aaa15de7b6e3546079193b803a534cc7d008e501e018dc99f25cc",
+      "alignedTextSha256": "3d5f37554e8aaa15de7b6e3546079193b803a534cc7d008e501e018dc99f25cc",
+      "wordingPreserved": true
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "sourceVerses": 879,
+      "alignedRows": 879,
+      "greekVerses": 866,
+      "sourceTextSha256": "4996b2abc21d25f4e70d1a42dfe599cfe3ef1f6b436b6c9b7fa6427464c92d54",
+      "alignedTextSha256": "4996b2abc21d25f4e70d1a42dfe599cfe3ef1f6b436b6c9b7fa6427464c92d54",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Acts",
+      "id": "acts",
+      "sourceVerses": 1004,
+      "alignedRows": 1006,
+      "greekVerses": 1002,
+      "sourceTextSha256": "cab9e56507f98282580b5d1a11d4a65e9391705dfd80dad5b5c0448aee3765f8",
+      "alignedTextSha256": "cab9e56507f98282580b5d1a11d4a65e9391705dfd80dad5b5c0448aee3765f8",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Romans",
+      "id": "romans",
+      "sourceVerses": 433,
+      "alignedRows": 433,
+      "greekVerses": 430,
+      "sourceTextSha256": "b8f6e17f9ffa5ccc43aa4cbb9e36b15143632a1be6818bab25ce1e4723ad8ede",
+      "alignedTextSha256": "b8f6e17f9ffa5ccc43aa4cbb9e36b15143632a1be6818bab25ce1e4723ad8ede",
+      "wordingPreserved": true
+    },
+    {
+      "book": "I Corinthians",
+      "id": "i-corinthians",
+      "sourceVerses": 437,
+      "alignedRows": 437,
+      "greekVerses": 437,
+      "sourceTextSha256": "90fa4c18803d51fc0e86f06329e233bd1a97587f62cd2e67ad3de4984585fb4c",
+      "alignedTextSha256": "90fa4c18803d51fc0e86f06329e233bd1a97587f62cd2e67ad3de4984585fb4c",
+      "wordingPreserved": true
+    },
+    {
+      "book": "II Corinthians",
+      "id": "ii-corinthians",
+      "sourceVerses": 255,
+      "alignedRows": 256,
+      "greekVerses": 256,
+      "sourceTextSha256": "092d622c2e3e6f9756c26976c4a1320ba7722a3ef1af6de178d3106ad17be3ac",
+      "alignedTextSha256": "092d622c2e3e6f9756c26976c4a1320ba7722a3ef1af6de178d3106ad17be3ac",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Galatians",
+      "id": "galatians",
+      "sourceVerses": 149,
+      "alignedRows": 149,
+      "greekVerses": 149,
+      "sourceTextSha256": "1a6dd2da23170a7d65e174cb9b7c549b9aa92f32468e192ad318dcfdd43cd38a",
+      "alignedTextSha256": "1a6dd2da23170a7d65e174cb9b7c549b9aa92f32468e192ad318dcfdd43cd38a",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Ephesians",
+      "id": "ephesians",
+      "sourceVerses": 155,
+      "alignedRows": 155,
+      "greekVerses": 155,
+      "sourceTextSha256": "157553ec76c88ad97bfa2ff766e2e49bc1e234e884d72028235f019a9e861e34",
+      "alignedTextSha256": "157553ec76c88ad97bfa2ff766e2e49bc1e234e884d72028235f019a9e861e34",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Philippians",
+      "id": "philippians",
+      "sourceVerses": 104,
+      "alignedRows": 104,
+      "greekVerses": 104,
+      "sourceTextSha256": "ec10ec6da287996d4d2dbcaeeaf181e34977aa31e02df0cd17b6295900851f24",
+      "alignedTextSha256": "ec10ec6da287996d4d2dbcaeeaf181e34977aa31e02df0cd17b6295900851f24",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Colossians",
+      "id": "colossians",
+      "sourceVerses": 95,
+      "alignedRows": 95,
+      "greekVerses": 95,
+      "sourceTextSha256": "9f58857ce80140a34957b0f5abf45e9d985358e0423a1433e07636425ab3dc7a",
+      "alignedTextSha256": "9f58857ce80140a34957b0f5abf45e9d985358e0423a1433e07636425ab3dc7a",
+      "wordingPreserved": true
+    },
+    {
+      "book": "I Thessalonians",
+      "id": "i-thessalonians",
+      "sourceVerses": 88,
+      "alignedRows": 89,
+      "greekVerses": 89,
+      "sourceTextSha256": "d8147651709207591f1e2669f95f0115b71d7ed06a039cdfe9fff0dbbe3283be",
+      "alignedTextSha256": "d8147651709207591f1e2669f95f0115b71d7ed06a039cdfe9fff0dbbe3283be",
+      "wordingPreserved": true
+    },
+    {
+      "book": "II Thessalonians",
+      "id": "ii-thessalonians",
+      "sourceVerses": 46,
+      "alignedRows": 47,
+      "greekVerses": 47,
+      "sourceTextSha256": "5a575ea860a8ab0842923b091ce340719b8bdcfc2d8bdeb1c81063d0d74de57c",
+      "alignedTextSha256": "5a575ea860a8ab0842923b091ce340719b8bdcfc2d8bdeb1c81063d0d74de57c",
+      "wordingPreserved": true
+    },
+    {
+      "book": "I Timothy",
+      "id": "i-timothy",
+      "sourceVerses": 113,
+      "alignedRows": 113,
+      "greekVerses": 113,
+      "sourceTextSha256": "805309aecaeb898963f3fa5f4a0be04768bcfdc980bcfca3caf534cb16e74f5e",
+      "alignedTextSha256": "805309aecaeb898963f3fa5f4a0be04768bcfdc980bcfca3caf534cb16e74f5e",
+      "wordingPreserved": true
+    },
+    {
+      "book": "II Timothy",
+      "id": "ii-timothy",
+      "sourceVerses": 83,
+      "alignedRows": 83,
+      "greekVerses": 83,
+      "sourceTextSha256": "494fd7a91cae902439cc0284d7e92778ecacf611b4a61babd60eb7a5f08b8f29",
+      "alignedTextSha256": "494fd7a91cae902439cc0284d7e92778ecacf611b4a61babd60eb7a5f08b8f29",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Titus",
+      "id": "titus",
+      "sourceVerses": 46,
+      "alignedRows": 46,
+      "greekVerses": 46,
+      "sourceTextSha256": "5d018498745514d66c366f95ea21c97691881b701ffec7c2f63e17ad6e684594",
+      "alignedTextSha256": "5d018498745514d66c366f95ea21c97691881b701ffec7c2f63e17ad6e684594",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Philemon",
+      "id": "philemon",
+      "sourceVerses": 25,
+      "alignedRows": 25,
+      "greekVerses": 25,
+      "sourceTextSha256": "e094ef57644cf2a3ce362a6c0e65e8dab692924f05f617d7cdd72ed5690bc579",
+      "alignedTextSha256": "e094ef57644cf2a3ce362a6c0e65e8dab692924f05f617d7cdd72ed5690bc579",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Hebrews",
+      "id": "hebrews",
+      "sourceVerses": 303,
+      "alignedRows": 303,
+      "greekVerses": 303,
+      "sourceTextSha256": "b35d555a0e0aedd4e9242f5e90221041769aba89b1dbbfc818d04ecabb2064c8",
+      "alignedTextSha256": "b35d555a0e0aedd4e9242f5e90221041769aba89b1dbbfc818d04ecabb2064c8",
+      "wordingPreserved": true
+    },
+    {
+      "book": "James",
+      "id": "james",
+      "sourceVerses": 108,
+      "alignedRows": 108,
+      "greekVerses": 108,
+      "sourceTextSha256": "9a6caece40fe6e754d26db88c35099fd2c7acd55f7dbef77962e58a2e03f9e36",
+      "alignedTextSha256": "9a6caece40fe6e754d26db88c35099fd2c7acd55f7dbef77962e58a2e03f9e36",
+      "wordingPreserved": true
+    },
+    {
+      "book": "I Peter",
+      "id": "i-peter",
+      "sourceVerses": 105,
+      "alignedRows": 105,
+      "greekVerses": 105,
+      "sourceTextSha256": "4d9015a33b4fcd6c275de7688486bf83eaa647e187069fb2c4031be51b200b4d",
+      "alignedTextSha256": "4d9015a33b4fcd6c275de7688486bf83eaa647e187069fb2c4031be51b200b4d",
+      "wordingPreserved": true
+    },
+    {
+      "book": "II Peter",
+      "id": "ii-peter",
+      "sourceVerses": 61,
+      "alignedRows": 61,
+      "greekVerses": 61,
+      "sourceTextSha256": "4128ae2b975bc66e93ffda9b23b1217a82150e9032315abf258c5bb7954732a6",
+      "alignedTextSha256": "4128ae2b975bc66e93ffda9b23b1217a82150e9032315abf258c5bb7954732a6",
+      "wordingPreserved": true
+    },
+    {
+      "book": "I John",
+      "id": "i-john",
+      "sourceVerses": 105,
+      "alignedRows": 105,
+      "greekVerses": 105,
+      "sourceTextSha256": "24942d0a2072d38680de28119fe09b7d5b37d2d232275aa7a32e7509f2261aa2",
+      "alignedTextSha256": "24942d0a2072d38680de28119fe09b7d5b37d2d232275aa7a32e7509f2261aa2",
+      "wordingPreserved": true
+    },
+    {
+      "book": "II John",
+      "id": "ii-john",
+      "sourceVerses": 13,
+      "alignedRows": 13,
+      "greekVerses": 13,
+      "sourceTextSha256": "5456479b8f9623cc39e882bcea2c524f9db8906c3e84e650cffae2deaa0fb48e",
+      "alignedTextSha256": "5456479b8f9623cc39e882bcea2c524f9db8906c3e84e650cffae2deaa0fb48e",
+      "wordingPreserved": true
+    },
+    {
+      "book": "III John",
+      "id": "iii-john",
+      "sourceVerses": 14,
+      "alignedRows": 15,
+      "greekVerses": 15,
+      "sourceTextSha256": "5e731a9e601940b7e5715407b52289cb3d9459ce3c83aabec7d9575e8b05245f",
+      "alignedTextSha256": "5e731a9e601940b7e5715407b52289cb3d9459ce3c83aabec7d9575e8b05245f",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Jude",
+      "id": "jude",
+      "sourceVerses": 25,
+      "alignedRows": 25,
+      "greekVerses": 25,
+      "sourceTextSha256": "5ff40defde8c2239b62b022f19b85949596a3fe24ee334aa64385feae4ee82f8",
+      "alignedTextSha256": "5ff40defde8c2239b62b022f19b85949596a3fe24ee334aa64385feae4ee82f8",
+      "wordingPreserved": true
+    },
+    {
+      "book": "Revelation",
+      "id": "revelation",
+      "sourceVerses": 405,
+      "alignedRows": 405,
+      "greekVerses": 405,
+      "sourceTextSha256": "757e02d99ad5ce9ce8b32db72f90ecc06c63e06a336980f46ef5fa6b73e69bd0",
+      "alignedTextSha256": "757e02d99ad5ce9ce8b32db72f90ecc06c63e06a336980f46ef5fa6b73e69bd0",
+      "wordingPreserved": true
+    }
+  ],
+  "adjustments": [
+    {
+      "book": "Matthew",
+      "explanation": "Douay–Rheims 17:14 is split at “saying”; 17:15–26 are displayed at Greek 17:16–27."
+    },
+    {
+      "book": "Mark",
+      "explanation": "Douay–Rheims 4:40 is divided between Greek 4:40–41. Douay–Rheims 8:39 becomes Greek 9:1, and 9:1–49 follows at Greek 9:2–50."
+    },
+    {
+      "book": "Luke",
+      "explanation": "The opening clause of Douay–Rheims 7:19, John calling two disciples, is joined to Greek 7:18; the sending remains at Greek 7:19."
+    },
+    {
+      "book": "John",
+      "explanation": "Douay–Rheims 6:51–52 is joined at Greek 6:51; 6:53–72 follows at Greek 6:52–71. Douay–Rheims 11:56 is divided at the chief priests’ commandment into Greek 11:56–57."
+    },
+    {
+      "book": "Acts",
+      "explanation": "Douay–Rheims 7:55 is divided into Greek 7:55–56; source 7:56–59 follows at Greek 7:57–60. Saul’s consent from the end of source 7:59 begins Greek 8:1. Source 14:6 is divided at the preaching clause, and source 14:7–27 follows at Greek 14:8–28. Both editions have Acts 19:40 as their final verse; no artificial verse 41 is added."
+    },
+    {
+      "book": "I Corinthians",
+      "explanation": "The first clause of Douay–Rheims 9:21 (“under the law”) is joined to Greek 9:20; its second clause (“without the law”) remains at Greek 9:21."
+    },
+    {
+      "book": "II Corinthians",
+      "explanation": "Douay–Rheims 1:23 is divided at “not because” into Greek 1:23–24. Both editions have 13 verses in chapter 13; their numbering already agrees."
+    },
+    {
+      "book": "Ephesians",
+      "explanation": "The concluding clause of Douay–Rheims 5:13, concerning what is made manifest, begins Greek 5:14."
+    },
+    {
+      "book": "Philippians",
+      "explanation": "The opening sentence of Douay–Rheims 4:22 is joined to Greek 4:21. Philippians 1:16–17 already follows the SBLGNT order, so no KJV-style swap is applied."
+    },
+    {
+      "book": "I Thessalonians",
+      "explanation": "The opening greeting in Douay–Rheims 1:2 is joined to Greek 1:1. Douay–Rheims 4:11 is divided before the instruction to walk honestly into Greek 4:11–12; source 4:12–17 follows at Greek 4:13–18."
+    },
+    {
+      "book": "II Thessalonians",
+      "explanation": "Douay–Rheims 2:10 is divided at “Therefore God” into Greek 2:10–11; source 2:11–16 follows at Greek 2:12–17."
+    },
+    {
+      "book": "III John",
+      "explanation": "Douay–Rheims verse 14 is divided before “Peace be to thee” into Greek verses 14–15."
+    }
+  ],
+  "englishOnlyRows": [
+    {
+      "book": "Matthew",
+      "id": "matthew",
+      "chapter": 17,
+      "verse": 21,
+      "refs": [
+        {
+          "book": "Matthew",
+          "chapter": 17,
+          "verse": 20
+        }
+      ]
+    },
+    {
+      "book": "Matthew",
+      "id": "matthew",
+      "chapter": 18,
+      "verse": 11,
+      "refs": [
+        {
+          "book": "Matthew",
+          "chapter": 18,
+          "verse": 11
+        }
+      ]
+    },
+    {
+      "book": "Matthew",
+      "id": "matthew",
+      "chapter": 23,
+      "verse": 14,
+      "refs": [
+        {
+          "book": "Matthew",
+          "chapter": 23,
+          "verse": 14
+        }
+      ]
+    },
+    {
+      "book": "Mark",
+      "id": "mark",
+      "chapter": 7,
+      "verse": 16,
+      "refs": [
+        {
+          "book": "Mark",
+          "chapter": 7,
+          "verse": 16
+        }
+      ]
+    },
+    {
+      "book": "Mark",
+      "id": "mark",
+      "chapter": 9,
+      "verse": 44,
+      "refs": [
+        {
+          "book": "Mark",
+          "chapter": 9,
+          "verse": 43
+        }
+      ]
+    },
+    {
+      "book": "Mark",
+      "id": "mark",
+      "chapter": 9,
+      "verse": 46,
+      "refs": [
+        {
+          "book": "Mark",
+          "chapter": 9,
+          "verse": 45
+        }
+      ]
+    },
+    {
+      "book": "Mark",
+      "id": "mark",
+      "chapter": 11,
+      "verse": 26,
+      "refs": [
+        {
+          "book": "Mark",
+          "chapter": 11,
+          "verse": 26
+        }
+      ]
+    },
+    {
+      "book": "Mark",
+      "id": "mark",
+      "chapter": 15,
+      "verse": 28,
+      "refs": [
+        {
+          "book": "Mark",
+          "chapter": 15,
+          "verse": 28
+        }
+      ]
+    },
+    {
+      "book": "Luke",
+      "id": "luke",
+      "chapter": 17,
+      "verse": 36,
+      "refs": [
+        {
+          "book": "Luke",
+          "chapter": 17,
+          "verse": 36
+        }
+      ]
+    },
+    {
+      "book": "Luke",
+      "id": "luke",
+      "chapter": 23,
+      "verse": 17,
+      "refs": [
+        {
+          "book": "Luke",
+          "chapter": 23,
+          "verse": 17
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 5,
+      "verse": 4,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 5,
+          "verse": 4
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 7,
+      "verse": 53,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 7,
+          "verse": 53
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 1,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 1
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 2,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 2
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 3,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 3
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 4,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 4
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 5,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 5
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 6,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 6
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 7,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 7
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 8,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 8
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 9,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 9
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 10,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 10
+        }
+      ]
+    },
+    {
+      "book": "John",
+      "id": "john",
+      "chapter": 8,
+      "verse": 11,
+      "refs": [
+        {
+          "book": "John",
+          "chapter": 8,
+          "verse": 11
+        }
+      ]
+    },
+    {
+      "book": "Acts",
+      "id": "acts",
+      "chapter": 8,
+      "verse": 37,
+      "refs": [
+        {
+          "book": "Acts",
+          "chapter": 8,
+          "verse": 37
+        }
+      ]
+    },
+    {
+      "book": "Acts",
+      "id": "acts",
+      "chapter": 15,
+      "verse": 34,
+      "refs": [
+        {
+          "book": "Acts",
+          "chapter": 15,
+          "verse": 34
+        }
+      ]
+    },
+    {
+      "book": "Acts",
+      "id": "acts",
+      "chapter": 24,
+      "verse": 7,
+      "refs": [
+        {
+          "book": "Acts",
+          "chapter": 24,
+          "verse": 7
+        }
+      ]
+    },
+    {
+      "book": "Acts",
+      "id": "acts",
+      "chapter": 28,
+      "verse": 29,
+      "refs": [
+        {
+          "book": "Acts",
+          "chapter": 28,
+          "verse": 29
+        }
+      ]
+    },
+    {
+      "book": "Romans",
+      "id": "romans",
+      "chapter": 16,
+      "verse": 25,
+      "refs": [
+        {
+          "book": "Romans",
+          "chapter": 16,
+          "verse": 25
+        }
+      ]
+    },
+    {
+      "book": "Romans",
+      "id": "romans",
+      "chapter": 16,
+      "verse": 26,
+      "refs": [
+        {
+          "book": "Romans",
+          "chapter": 16,
+          "verse": 26
+        }
+      ]
+    },
+    {
+      "book": "Romans",
+      "id": "romans",
+      "chapter": 16,
+      "verse": 27,
+      "refs": [
+        {
+          "book": "Romans",
+          "chapter": 16,
+          "verse": 27
+        }
+      ]
+    }
+  ],
+  "verification": "For every book, whitespace-normalized concatenation of every aligned English row equals the original Douay–Rheims scripture text exactly, including punctuation. All historical annotations are retained exactly once. Every Greek source verse has a nonempty English pairing.",
+  "scope": "Explicit verse splits/joins preserve source references. The Catholic Vulgate tradition and SBLGNT critical text are not word-for-word equivalent; no word-level English alignment is claimed."
+}

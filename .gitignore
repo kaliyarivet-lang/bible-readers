@@ -1,0 +1,12 @@
+# Generated collection output and local preview configuration.
+/dist/
+/.openai/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
+
+# Keep apps/*/dist: it contains the bundled Bible and dictionary data.
+
+Bible_Readers_GitHub_Ready*.zip

@@ -1,0 +1,44 @@
+{
+  "result": "passed",
+  "output": "dist/bible-readers",
+  "readers": {
+    "hebrew": {
+      "books": 39,
+      "chapters": 929,
+      "reading_rows": 23206,
+      "manifest_identity": "https://portable-reader.invalid/bible-readers/hebrew/",
+      "original_data_comparison": {
+        "status": "passed",
+        "unchanged_files": 993,
+        "commit": "7a5c6530b4a989048fa27f0579a413f10769ed2c"
+      }
+    },
+    "new-testament": {
+      "books": 27,
+      "chapters": 260,
+      "reading_rows": 7957,
+      "manifest_identity": "https://portable-reader.invalid/bible-readers/new-testament/",
+      "original_data_comparison": {
+        "status": "passed",
+        "unchanged_files": 306,
+        "commit": "248c6b0358e15d01340e9c747bd784f05cdd56cd"
+      }
+    },
+    "lxx": {
+      "books": 52,
+      "chapters": 1104,
+      "reading_rows": 28619,
+      "manifest_identity": "https://portable-reader.invalid/bible-readers/lxx/",
+      "original_data_comparison": {
+        "status": "passed",
+        "unchanged_files": 1275,
+        "commit": "f062efb377ab35459ee26fd1a4a45ce86b2db27a"
+      }
+    }
+  },
+  "local_references_checked": 60,
+  "json_files_checked": 2527,
+  "bookmark_tests": "✔ the module imports without a browser or DOM (1.241667ms)\n✔ all three real catalogs export and import chapter plus verse bookmarks (2.325876ms)\n✔ canonical keys and names come from the catalog, not supplied fields (0.260361ms)\n✔ LXX lettered additions and unnumbered introduction retain exact string identifiers (0.280041ms)\n✔ a wrapped file from another reader is rejected, including empty exports (0.556917ms)\n✔ legacy bare arrays use the same validation and preserve historical numeric types (0.221463ms)\n✔ unsupported formats, versions and malformed JSON are rejected (2.087217ms)\n✔ unknown books and invalid chapter or verse coordinates are rejected (0.738059ms)\n✔ catalog verse lists accept retained English-only New Testament verses (0.198879ms)\n✔ merge keeps existing order, deduplicates and separates chapter from verse bookmarks (0.484228ms)\n✔ one invalid record rejects the entire proposed import and leaves input arrays untouched (0.195554ms)\n✔ empty imports preserve existing bookmarks and corrupt existing data blocks merging (0.247362ms)\n✔ optional display labels are bounded and require a valid verse (0.420723ms)\n✔ import byte limits include multibyte text (40.539327ms)\n✔ extra object properties never enter canonical bookmarks (0.275614ms)\nℹ tests 15\nℹ suites 0\nℹ pass 15\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 58.941943",
+  "files": 2595,
+  "bytes": 365764678
+}

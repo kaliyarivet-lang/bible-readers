@@ -1,0 +1,27 @@
+{
+  "label": "Brenton Septuagint · eBible edition",
+  "credit": "English translation by Sir Lancelot Charles Lee Brenton. Public domain. Electronic text supplied by eBible.org.",
+  "license": "Public domain",
+  "links": [
+    {
+      "label": "Brenton English source and downloads",
+      "url": "https://ebible.org/find/details.php?id=eng-Brenton"
+    },
+    {
+      "label": "English text public-domain notice",
+      "url": "https://ebible.org/eng-Brenton/copyright.htm"
+    },
+    {
+      "label": "History of Brenton’s editions (IOSCS)",
+      "url": "https://septuaginta.uni-goettingen.de/ioscs/brenton/"
+    },
+    {
+      "label": "Independent Brenton 4 Maccabees witness (CCEL)",
+      "url": "https://www.ccel.org/ccel/brenton/lxx2/files/MaccabeesIV/index.html"
+    }
+  ],
+  "editionNote": "The source includes documented corrections to the 1870 printed diglot. The reader preserves its traditional wording and source notes; it does not use LXX2012 or Updated Brenton.",
+  "alignmentNote": "The paired Brenton Greek and English follow Septuagint numbering. Original suffix labels are retained. Edition-specific gaps and the Sirach 7 clause mapping are labeled at the affected verses.",
+  "sourceDate": "2026-12-02",
+  "sha256": "19ea0ae9e48118d60b9d4e352df737d33de7694c069111eda18906a11895ed1c"
+}

@@ -1,0 +1,531 @@
+{
+  "independentRawUsfmScanner": true,
+  "allBookReadingTextExact": true,
+  "allSourceNotesCountPreserved": true,
+  "books": 52,
+  "sourceRows": 28616,
+  "sourceNotes": 2746,
+  "wordsIncludingHeadingsAndIntroduction": 745821,
+  "results": [
+    {
+      "id": "1ch",
+      "sourceFile": "14-1CHeng-Brenton.usfm",
+      "sourceSha256": "70f457a282053e3a2f0bb186952ec759f85a006525aeb696ff2e756d017df415",
+      "readingTextSha256": "0b61dce9ae846dd3e2ea062399756d3f089b13d7b323089017cba378bcb25517",
+      "words": 19851,
+      "sourceRows": 931,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "1es",
+      "sourceFile": "54-1ESeng-Brenton.usfm",
+      "sourceSha256": "332cc20ed61bf0cc620d950db3b70934676089ed1f51e08646aac9a9327c502f",
+      "readingTextSha256": "c30772d593dc9f7e0ae120d5a03683750a5793f3d73d67e10d6f42fce3664ac0",
+      "words": 11783,
+      "sourceRows": 448,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "1ki",
+      "sourceFile": "12-1KIeng-Brenton.usfm",
+      "sourceSha256": "4740049cac959b18ccd956ca1254f1f1d753f1cb4dc99ce83216af5d079cb286",
+      "readingTextSha256": "9829271699980b725ebf2bceb8aedbd5528585984e1e9f52256e6298e87c8b0f",
+      "words": 25369,
+      "sourceRows": 823,
+      "notes": 327,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "1ma",
+      "sourceFile": "52-1MAeng-Brenton.usfm",
+      "sourceSha256": "fede7fa79e0acdc0b11b1f1aba3208e8dc267d1170dec0b372b5c83f1bfe3ffd",
+      "readingTextSha256": "aeb6118e9f6aa43b07f8e36311fca4a72447af14f3f4b1956570595371567f0b",
+      "words": 23135,
+      "sourceRows": 924,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "1sa",
+      "sourceFile": "10-1SAeng-Brenton.usfm",
+      "sourceSha256": "5dc9e176628d4e64568c15a2c766a59647dde88cd72a7efbd4417395ce56dc03",
+      "readingTextSha256": "1ff1ddd91bac2f09b8ea5ef09880000ff7abbf1f1f0af0fd1f85b27fc5b0219e",
+      "words": 25375,
+      "sourceRows": 792,
+      "notes": 253,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "2ch",
+      "sourceFile": "15-2CHeng-Brenton.usfm",
+      "sourceSha256": "01d4fc6568e4dc8c950130b80f5b1ce4da00239be5fe68d79bff22593a43d200",
+      "readingTextSha256": "37d291db9bfffd78b3ad69631f70cd93c424deba7c9a9ebda859d4ea5aa9a1e8",
+      "words": 26402,
+      "sourceRows": 832,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "2ki",
+      "sourceFile": "13-2KIeng-Brenton.usfm",
+      "sourceSha256": "f9190dbfc9af272ae7dca54c4f31c97f5b9c35eacb65c9178c2bd2acdf217039",
+      "readingTextSha256": "21edc677d58f19e0fd4d7934ee0a871b97d34dce948d87940ca81b0ba446fafa",
+      "words": 23662,
+      "sourceRows": 723,
+      "notes": 312,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "2ma",
+      "sourceFile": "53-2MAeng-Brenton.usfm",
+      "sourceSha256": "6de15136c844391cfd27eeec8728396ed73c7addbc8ea716caa23385ad958797",
+      "readingTextSha256": "b6315ceabe85961a816d06729e116a02c2fb7a93b681fe4aca5347ce7c8eb0b7",
+      "words": 16343,
+      "sourceRows": 555,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "2sa",
+      "sourceFile": "11-2SAeng-Brenton.usfm",
+      "sourceSha256": "20680eebfa8a90ac6561d0ac41627efb5ed586d60e56c50c12936d0a657a4c51",
+      "readingTextSha256": "71ff39b0e99a2386c169b43bd80bf8738f8f1b1cbc284b3fd4724ef1fcd80549",
+      "words": 21716,
+      "sourceRows": 697,
+      "notes": 138,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "3ma",
+      "sourceFile": "57-3MAeng-Brenton.usfm",
+      "sourceSha256": "99d828e6907349d5fc109b0372a8dad13b1a7b16672fb516b8de9934cd163fc5",
+      "readingTextSha256": "470f3e6302607fd092dc079ffbe7d00eb6315c5b5299e10c6fbe66d88e7e7fe7",
+      "words": 6689,
+      "sourceRows": 228,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "4ma",
+      "sourceFile": "59-4MAeng-Brenton.usfm",
+      "sourceSha256": "e2a87a13d880b78c754b63064627a33ab730eaccc96af66913545bec65e94a2e",
+      "readingTextSha256": "fe2b4071e9c85d62c76e1844b7ea85704cf1755d0deceb9c5ea779507df269c6",
+      "words": 10320,
+      "sourceRows": 483,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "amo",
+      "sourceFile": "31-AMOeng-Brenton.usfm",
+      "sourceSha256": "780a748c1791c11f01bc9e2d88bcf6a2f671705d862d144b012702bdb1bd80f2",
+      "readingTextSha256": "2c3969c1c46a292d3e02f2e9504ff7dda407f6ad9b9cb29cd5e8b8887154f95a",
+      "words": 4278,
+      "sourceRows": 146,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "bar",
+      "sourceFile": "47-BAReng-Brenton.usfm",
+      "sourceSha256": "c039e0e1324cf28f68f8db80e6ac5cf9f74fb3571533e2b3e42999227a21d92e",
+      "readingTextSha256": "11cad3de1d6b84509e1c5015b0e4d8ce395b54c48ad7b0764e5e77fd87fdb1e4",
+      "words": 3367,
+      "sourceRows": 140,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "bel",
+      "sourceFile": "51-BELeng-Brenton.usfm",
+      "sourceSha256": "da6eefa273d6a90383f2c83b8a825b1af946280d25850f5c79f00997be437459",
+      "readingTextSha256": "00581600db8224910c3199100e04995ba957fab4983a87f543f1ce3ac2811189",
+      "words": 1071,
+      "sourceRows": 42,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "dag",
+      "sourceFile": "66-DAGeng-Brenton.usfm",
+      "sourceSha256": "dbc768d0006c457b320e3164a9d6a6dac87b2b228cf6c4c13b10006f8d36c435",
+      "readingTextSha256": "a0acdc8603b6b4e21f3a43b32f72ca9b6dae1fd3d656e8ce05e78dc3b9fd38eb",
+      "words": 12806,
+      "sourceRows": 422,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "deu",
+      "sourceFile": "06-DEUeng-Brenton.usfm",
+      "sourceSha256": "544ee5d28db319e3d400cc596e082d8d39e0c06dba7decfdbfef38af84df9cf5",
+      "readingTextSha256": "c1232566e20a1d772d27077ebec7244a9290fa024dcdbac2e581c51dab72084b",
+      "words": 28909,
+      "sourceRows": 958,
+      "notes": 155,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "ecc",
+      "sourceFile": "22-ECCeng-Brenton.usfm",
+      "sourceSha256": "e3336ad868ebfe8ce0c0a1a4a268e997d2fe4a533a8818f319178a8dc4bd4179",
+      "readingTextSha256": "ff8437a562ec87212919ee95abd1f452e38f82998c870683d97171a59e2f6481",
+      "words": 5792,
+      "sourceRows": 222,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "esg",
+      "sourceFile": "43-ESGeng-Brenton.usfm",
+      "sourceSha256": "802eaa26f9ed82c4f90e1a8906ba767ddba2ad8a43f28ba804e145bcb2f550ad",
+      "readingTextSha256": "d4689ddcd39f810d5f38112c4eaa364ad07e0634175e0c9c34e4e370c44b0448",
+      "words": 7445,
+      "sourceRows": 252,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "exo",
+      "sourceFile": "03-EXOeng-Brenton.usfm",
+      "sourceSha256": "a542eeecb12694d47adbda782746dd8604ec27001a7ff386c81084a6a98bb31a",
+      "readingTextSha256": "562f6b4d6e999c16d1476b3bbd6ab1806350ab835918a441bfbf5b87fb9f6d7b",
+      "words": 31607,
+      "sourceRows": 1166,
+      "notes": 169,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "ezk",
+      "sourceFile": "27-EZKeng-Brenton.usfm",
+      "sourceSha256": "ced36a383d829e2adf65a5a0d4d0fb63c0b19fcd6c913c1b247a6bbceb865837",
+      "readingTextSha256": "bad701a74788ba6274e4b500a27ef0b252ad5300f49649bd04d4ede942614f5c",
+      "words": 38247,
+      "sourceRows": 1265,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "ezr",
+      "sourceFile": "16-EZReng-Brenton.usfm",
+      "sourceSha256": "865a7234643ed60d18d17a2b5f0cacd33de46780ecc7a3719559d542e5439ce9",
+      "readingTextSha256": "02ed69b47826f8a71b589b23a78c90aafdf3925eb02ab03e952914ddea9c0611",
+      "words": 17146,
+      "sourceRows": 669,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "gen",
+      "sourceFile": "02-GENeng-Brenton.usfm",
+      "sourceSha256": "e2a893272a94fafd20a0efdc7fda0e0c72a2d623ac9d40ca5fd8d29f7d06035a",
+      "readingTextSha256": "091a79df5f7c641b7db7f80609ee1c2a198c5ac5046762906fe0666c189b5833",
+      "words": 39131,
+      "sourceRows": 1532,
+      "notes": 197,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "hab",
+      "sourceFile": "36-HABeng-Brenton.usfm",
+      "sourceSha256": "303898e0114c07da1775d4c30486cafd79148d20b566ba15048676a5ff9e0345",
+      "readingTextSha256": "c80ef207ebfc8d0c7385c15462a787e12ba61d7ef0477649c13d39d799965ece",
+      "words": 1507,
+      "sourceRows": 56,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "hag",
+      "sourceFile": "38-HAGeng-Brenton.usfm",
+      "sourceSha256": "f9a5d18c491183c94b769de2fe3e45f4ea90d700078913a630e5502d81142027",
+      "readingTextSha256": "3b7ca91b02bb69a24a2af34bc7395dd09c057a3097829fe46f4673050e5547ef",
+      "words": 1184,
+      "sourceRows": 38,
+      "notes": 10,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "hos",
+      "sourceFile": "29-HOSeng-Brenton.usfm",
+      "sourceSha256": "8aabfbab009e73180f7488943371f516eedb049f82f9eae89837812fcf0554d3",
+      "readingTextSha256": "1a855a356fe877ce0b9e21a7ac50117f8d13c8ed02c4e8e1be99b32a51342603",
+      "words": 5328,
+      "sourceRows": 197,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "isa",
+      "sourceFile": "24-ISAeng-Brenton.usfm",
+      "sourceSha256": "ecbec298da616ac51bc1acf9d9c77d197e5cf283d6bc13d1fddc1cf2b74585a0",
+      "readingTextSha256": "fb8c109188b9dc405e43634761d57e9bd496192cfe39c689a2f43158b3cd12d4",
+      "words": 36874,
+      "sourceRows": 1289,
+      "notes": 211,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "jdg",
+      "sourceFile": "08-JDGeng-Brenton.usfm",
+      "sourceSha256": "a3fe9aa825e7cf458fef67256890149d364d3cf862d5c54b335930d6f793b541",
+      "readingTextSha256": "51ad68aa917f69ba1a4b3ceb586c209e89f8b8dbf5547e3f6e63a13b7116530a",
+      "words": 19271,
+      "sourceRows": 618,
+      "notes": 160,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "jdt",
+      "sourceFile": "42-JDTeng-Brenton.usfm",
+      "sourceSha256": "ea2d3200f7a8df07ea545f8aab4c81af283bc345a6ddbf7fb051fee62fcfcfde",
+      "readingTextSha256": "8df8e5865a15b312925855f0cf9e9b8e969cb7e04c847faac459903841b89ca4",
+      "words": 11059,
+      "sourceRows": 339,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "jer",
+      "sourceFile": "25-JEReng-Brenton.usfm",
+      "sourceSha256": "bfb4da3699722a3947974db35490eda6d91a52f2c42a994ffc63610548ab0e51",
+      "readingTextSha256": "f48174b9af3868491048cc1346e99dc2debc0c0b6b9af3933a74f4143c963821",
+      "words": 37814,
+      "sourceRows": 1299,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "job",
+      "sourceFile": "19-JOBeng-Brenton.usfm",
+      "sourceSha256": "0fa566247526a5c0aa6255cbdb5f0fb47eb8ab0932220bcbb3b51f29659145e7",
+      "readingTextSha256": "8f808539dfe6d1afddd8e34e9b5999b5819cfeb83d4f55a7d0ec070e1cc5424d",
+      "words": 19492,
+      "sourceRows": 1082,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "jol",
+      "sourceFile": "30-JOLeng-Brenton.usfm",
+      "sourceSha256": "a288df07320771b824f0c9228b4e1445df0167560de3e81511902542ca3634dd",
+      "readingTextSha256": "eefec89ced73f01f62c4b9abef448bffca60ea11a3a496feef4fdf90bb19c8c3",
+      "words": 2045,
+      "sourceRows": 73,
+      "notes": 27,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "jon",
+      "sourceFile": "33-JONeng-Brenton.usfm",
+      "sourceSha256": "00eba3db479ff6b2221647ea990de1f2cc255525a0978ef5743ce1142eb7795b",
+      "readingTextSha256": "9a7b417051d1f1587d00db4403eb2a8c0eabda9d6350123e44e4320162d906da",
+      "words": 1287,
+      "sourceRows": 48,
+      "notes": 13,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "jos",
+      "sourceFile": "07-JOSeng-Brenton.usfm",
+      "sourceSha256": "d026604ec2eb73393f16b8137e65c1960552058ca39a817f23689421b0ffee5b",
+      "readingTextSha256": "af339574fc8c1e918d99372264911a8f8bb33b8b2a416d87b01ba2538706fe46",
+      "words": 18161,
+      "sourceRows": 659,
+      "notes": 124,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "lam",
+      "sourceFile": "26-LAMeng-Brenton.usfm",
+      "sourceSha256": "8bbc886d9507cac2c97d832b5fff53c389b61e7e0861284a0c756fe3487530aa",
+      "readingTextSha256": "99b258c1ecedb4316855a6c4373fb392e61325e0349b4791f94c0c9747b52fae",
+      "words": 3624,
+      "sourceRows": 153,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "lev",
+      "sourceFile": "04-LEVeng-Brenton.usfm",
+      "sourceSha256": "dac5ddb22d4ead14d64764332f2437c8ed1bd90c703ad9dc06a52c4437e65ee8",
+      "readingTextSha256": "5413f3c8b51f56400263a756b4a8b51d03d3f5cef3f4f5e7027c6fc6c5ce1ade",
+      "words": 24865,
+      "sourceRows": 859,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "lje",
+      "sourceFile": "48-LJEeng-Brenton.usfm",
+      "sourceSha256": "d77ea94eb5301d25c087aee8b3f532ec190c1b2e10ebcef0279118e8bd7ca538",
+      "readingTextSha256": "191d7b0241cbc83ca1e7850deca4541e8c054c69cc833a8eb03d9a9258cd75c3",
+      "words": 1692,
+      "sourceRows": 73,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "mal",
+      "sourceFile": "40-MALeng-Brenton.usfm",
+      "sourceSha256": "cc648f78cd5a9adbf423c9fefc5506f6d0793940fbb43e382374a666972b2493",
+      "readingTextSha256": "a9ac549b11e5afe793a9594c90d06adae0deb0c4ce36135baaed059479368244",
+      "words": 1855,
+      "sourceRows": 55,
+      "notes": 21,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "man",
+      "sourceFile": "55-MANeng-Brenton.usfm",
+      "sourceSha256": "9cfccbc3faa6e38130388baf1cc0f1062cbf9fa6216ad57d83dce5bf6d4d572d",
+      "readingTextSha256": "ba68595872d0211086064bb23ba484020ad1212dca7a9218e21878133b2d2fe1",
+      "words": 398,
+      "sourceRows": 15,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "mic",
+      "sourceFile": "34-MICeng-Brenton.usfm",
+      "sourceSha256": "7c8091709f4011d6d92771b9b6948bd13664ab26cc8f89bbf881033aebc67674",
+      "readingTextSha256": "347791313cc2dcd095b496c66125f75c49e65e3c357206316276d7906c5fddba",
+      "words": 3221,
+      "sourceRows": 105,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "nam",
+      "sourceFile": "35-NAMeng-Brenton.usfm",
+      "sourceSha256": "ca061c9dd00400d8c62747addba5a1d5640580d74df6795f7169c944f9f8d3e2",
+      "readingTextSha256": "84dc68950a53a8b6dc405138296849c8c89c38de3b1ba1f349000f9845af801e",
+      "words": 1311,
+      "sourceRows": 47,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "num",
+      "sourceFile": "05-NUMeng-Brenton.usfm",
+      "sourceSha256": "89a288ff4c9161b04ed03942c15ae39072c699786edfb10af58fbc3a779c85fe",
+      "readingTextSha256": "67a2386c75662eb7c0259217ada38a6b74a28a2d7fcdd9842ecbd39e77dbee52",
+      "words": 32758,
+      "sourceRows": 1288,
+      "notes": 151,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "oba",
+      "sourceFile": "32-OBAeng-Brenton.usfm",
+      "sourceSha256": "4a1534807a7fb218e368cd6c7bd0237919b304f5f746fddde3ef71b0a5cf144b",
+      "readingTextSha256": "f6e4ccf94d1a90b996a8870921cc6e830d6a391cd03251dd17b9703524729966",
+      "words": 681,
+      "sourceRows": 21,
+      "notes": 2,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "pro",
+      "sourceFile": "21-PROeng-Brenton.usfm",
+      "sourceSha256": "308af5a21c7f44f703d5f5b8cd6240d7fa19a20fb0ecc0ad996ea69f9b13bcd1",
+      "readingTextSha256": "a09794c318eec6de48fcc6fc9e0dc21187565f310924271bff2d4a7c4f9202e6",
+      "words": 16305,
+      "sourceRows": 938,
+      "notes": 115,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "psa",
+      "sourceFile": "20-PSAeng-Brenton.usfm",
+      "sourceSha256": "12602415af372ce675b511eae878b94fd12e048dd882110a3ce130d0eeed8622",
+      "readingTextSha256": "96a24a2901ed3fdeb814fde87cdbd5536179029540d31f5234a9b8f642f32594",
+      "words": 44590,
+      "sourceRows": 2535,
+      "notes": 311,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "rut",
+      "sourceFile": "09-RUTeng-Brenton.usfm",
+      "sourceSha256": "9acb07731583eda9b7ed8466b1ab2fddc2674b804583c4dcf00f11844af94c81",
+      "readingTextSha256": "e7bb026f1ba6112f65686859fa8f95b553a69a4140ff41fe325997b6dedeca5e",
+      "words": 2585,
+      "sourceRows": 85,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "sir",
+      "sourceFile": "46-SIReng-Brenton.usfm",
+      "sourceSha256": "bfea5307cd7861519072d11ea4ac5a0bda359fda3db5bd65777898e741acce28",
+      "readingTextSha256": "e5716a66fbaa63f741c56f84b07d10e7af06778b3f3a67f9dc863b7cd87b1acd",
+      "words": 27610,
+      "sourceRows": 1368,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "sng",
+      "sourceFile": "23-SNGeng-Brenton.usfm",
+      "sourceSha256": "386cb122c3a5a17e322214aa96cc260a2985d3555c85308da92f0b14f2d39852",
+      "readingTextSha256": "f63f699f5225f5db38873a85a3e1c7fc94879f8e9c3765d51ffab88b0dc362a7",
+      "words": 2656,
+      "sourceRows": 117,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "sus",
+      "sourceFile": "50-SUSeng-Brenton.usfm",
+      "sourceSha256": "608f30446689fa06c764595a94819def941edc25171f9cc27a1e1bc277dde328",
+      "readingTextSha256": "41240eb46ea82eb774d2495bd36630e1df1229116ee18c239cac16b71049f4ff",
+      "words": 1447,
+      "sourceRows": 64,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "tob",
+      "sourceFile": "41-TOBeng-Brenton.usfm",
+      "sourceSha256": "7577cc93b80697e2fdffcd5a584cc0bea3e14e32fabfd8249b0e94bda117c9b9",
+      "readingTextSha256": "bd5efa74f9f5c5bbda65d0f754cdf5e6b651ef50ce882877e40d90e8f1b9b6da",
+      "words": 6959,
+      "sourceRows": 245,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "wis",
+      "sourceFile": "45-WISeng-Brenton.usfm",
+      "sourceSha256": "d830949475255fe2fc2ef75b9dff4cf6459e4d76e041e49379fcd8cfac1b4c88",
+      "readingTextSha256": "fa46d500190e352b597c92f1587a66b738653df1f9c0234137c29a3ffd67f291",
+      "words": 10614,
+      "sourceRows": 436,
+      "notes": 0,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "zec",
+      "sourceFile": "39-ZECeng-Brenton.usfm",
+      "sourceSha256": "8d37e97a11208189e559cd07a7cb17b23d22285e7db803ca9ecde4121db7320e",
+      "readingTextSha256": "f8168c273f0cd9195e30645f05d8d34771b3d0c9912fcffe30e3edd150ebc28f",
+      "words": 6509,
+      "sourceRows": 211,
+      "notes": 50,
+      "entireReadingTextExact": true
+    },
+    {
+      "id": "zep",
+      "sourceFile": "37-ZEPeng-Brenton.usfm",
+      "sourceSha256": "74040a22bcfcd152f59074e237f73f02d92100671a80bf4dc9988e1452ed5d03",
+      "readingTextSha256": "c6f15030d89b1a6c573d7e97449a06c2841ee32e60686bb5da7d4b7e2cc34928",
+      "words": 1675,
+      "sourceRows": 53,
+      "notes": 0,
+      "entireReadingTextExact": true
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "preview_prefix": "/bible-readers/",
+  "checked_on": "2026-12-05",
+  "checks": {
+    "collection_homepage_desktop_and_393px": "passed",
+    "all_three_app_links_and_return_links": "passed",
+    "hebrew_colored_vowels_and_inline_word_study": "passed",
+    "nt_greek_douay_rheims_and_inline_parsing": "passed",
+    "lxx_brenton_and_inline_possible_parses": "passed",
+    "hebrew_bookmark_merge": "passed",
+    "nt_export_reimport_no_duplicates": "passed",
+    "lxx_export_and_merge_preserve_existing": "passed",
+    "lxx_wrong_reader_rejected_without_changes": "passed",
+    "lxx_intro_and_suffixed_verse_navigation": "passed",
+    "bookmarks_persist_after_reload": "passed",
+    "mobile_hebrew_header_and_bookmark_controls": "passed"
+  },
+  "scope": "Representative browser checks plus the full automated validation report. GitHub deployment is performed by the repository owner after upload."
+}

@@ -1,0 +1,75 @@
+{
+  "hebrew": {
+    "name": "Sefaria — Miqra according to the Masorah",
+    "url": "https://www.sefaria.org/Genesis?ven=Miqra_according_to_the_Masorah",
+    "editionUrl": "https://en.wikisource.org/wiki/User:Dovi/Miqra_according_to_the_Masorah",
+    "license": "CC BY-SA 4.0",
+    "note": "Hebrew words, vowel points and accents are preserved from Sefaria. Qere is displayed where supplied, with ketiv retained in the word panel. Qamatz qatan is Unicode U+05C7; hataf qamatz is U+05B3. No ordinary qamatz has been automatically relabeled.",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "licenseSource": "https://he.wikisource.org/wiki/ויקיטקסט:מבוא_למקרא_על_פי_המסורה/פרק_א"
+  },
+  "translation": {
+    "name": "King James Version (1769) — CrossWire / eBible.org",
+    "url": "https://ebible.org/eng-kjv/",
+    "license": "Public domain in the United States; UK Crown rights may apply",
+    "note": "English verses are mapped to Hebrew verse divisions, with their KJV references retained. Unnumbered Psalm superscriptions are included and identified."
+  },
+  "morphology": {
+    "name": "Open Scriptures Hebrew Bible",
+    "url": "https://github.com/openscriptures/morphhb",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb",
+    "note": "Word records are matched to Sefaria by exact consonants in chapter context. Known differences in pointing or word division are labeled. Unmatched words are not assigned guessed parsing."
+  },
+  "lexicon": {
+    "name": "Open Scriptures Hebrew Lexicon — Strong’s and Brown–Driver–Briggs",
+    "url": "https://github.com/openscriptures/HebrewLexicon",
+    "license": "CC BY 4.0; underlying dictionary text public domain",
+    "note": "Root values are explicit roots in the BDB lexical index or follow its documented etymology links. A historical lexical etymology is not always a secure modern linguistic reconstruction. A missing root is shown as unavailable, never guessed."
+  },
+  "numbering": {
+    "name": "Copenhagen Alliance, UBS/SIL and OSHB verse notes",
+    "url": "https://github.com/Copenhagen-Alliance/versification-specification",
+    "license": "CC BY-SA 4.0 for derived alignment",
+    "note": "Hebrew and KJV chapter and verse numbering can differ. Merged and split translation ranges carry a note."
+  },
+  "coverage": {
+    "words": 305452,
+    "analyzedWords": 304618,
+    "analysisCaveats": 8427,
+    "verses": 23206,
+    "chapters": 929,
+    "unmatchedWords": 834,
+    "explicitKetivMatches": 209,
+    "books": 39,
+    "differentWordDivision": 60,
+    "dictionaryEntries": 9839,
+    "entriesWithRoot": 6271,
+    "qamatzQatan": 7433,
+    "hatafQamatz": 620,
+    "pointingDifferences": 8158
+  },
+  "typography": {
+    "hebrew": {
+      "name": "Miqra Frank",
+      "basedOn": "Taamey Frank CLM Medium",
+      "author": "Yoram Gnat",
+      "sourceUrl": "https://culmus.sourceforge.io/taamim/index.html",
+      "sefariaFontUrl": "https://github.com/Sefaria/Sefaria-Project/tree/master/static/fonts/Taamey-Frank",
+      "license": "GPL v2 with font-embedding exception retained",
+      "licenseFile": "/licenses/taamey-frank-license.txt",
+      "licenseText": "/licenses/GPL-2.0.txt",
+      "correspondingSource": "/assets/font-source/miqra-frank-source.zip",
+      "changes": "Renamed family; qamatz qatan color layers enlarged 22%; hataf qamatz color layers enlarged 14%; light/dark palettes. Base outlines and shaping preserved, including foreground meteg in combined vowel ligature."
+    },
+    "interface": {
+      "name": "Inter",
+      "license": "SIL OFL"
+    },
+    "english": {
+      "name": "Source Serif 4",
+      "license": "SIL OFL"
+    }
+  }
+}

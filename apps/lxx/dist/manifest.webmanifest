@@ -1,0 +1,18 @@
+{
+  "name": "Septuaginta · Septuagint Reader",
+  "short_name": "Septuaginta",
+  "description": "Greek Septuagint, Brenton English, word study and bookmarks",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#176d62",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

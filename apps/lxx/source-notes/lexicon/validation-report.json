@@ -1,0 +1,34 @@
+{
+  "dictionaryEntries": 17340,
+  "indexedLemmas": 24876,
+  "lsjDefinitionsComparedWithSource": 11826,
+  "groupedGlossRecordsTrimmedBeforeSecondHeadword": 4,
+  "adjacentHeadwordSectionsInTrimmedRecords": 0,
+  "segmentationSamples": [
+    {
+      "key": "LSJ23348",
+      "lemma": "δαλός",
+      "definition": "δαλός: μελάνουρος ἰχθύς, Hsch."
+    },
+    {
+      "key": "LSJ92052",
+      "lemma": "ῥάγα",
+      "definition": "ῥάγα: ἀκμή, βία, ὁρμή, Hsch. ; but"
+    },
+    {
+      "key": "LSJ66295",
+      "lemma": "μέρα",
+      "definition": "μέρα: ὄμματα, Hsch."
+    },
+    {
+      "key": "LSJ6299",
+      "lemma": "ἀνάγαιον",
+      "definition": "ἀνάγαιον: ἀνὰ τὴν γῆν, Hsch."
+    }
+  ],
+  "allReferencedKeysPresent": true,
+  "shardsEqualCompiledDictionary": true,
+  "accentDistinctionsPreserved": true,
+  "joshuaAndAnointedSourcePreviewsVerified": true,
+  "emptyDefinitions": 0
+}

@@ -1,0 +1,41 @@
+{
+  "result": "passed",
+  "books": 52,
+  "totalsChecked": {
+    "greekVerses": 28597,
+    "englishVerses": 28617,
+    "words": 577381,
+    "analyzedWords": 526688,
+    "ambiguousAnalysisWords": 340337,
+    "morphGntMatchedWords": 470282,
+    "lexiconMatchedWords": 543388,
+    "candidateLexiconMatchedWords": 525232,
+    "ambiguousLexicalWords": 509336,
+    "verses": 28619,
+    "hintOnlyWords": 18550,
+    "hintLexiconMatchedWords": 18156,
+    "unavailableAnalysisWords": 32143,
+    "chapters": 1104,
+    "greekMissingVerses": 20,
+    "noteOnlyRows": 1,
+    "unnumberedIntroductions": 1
+  },
+  "sourceNotesPreserved": 2746,
+  "dictionaryEntriesValidated": 17340,
+  "uniqueWordIds": 577381,
+  "checks": [
+    "All Greek source verses and the Lamentations introduction reproduced exactly after whitespace normalization, including paragraph continuations.",
+    "Every aligned English row, source reference and all 2,746 source notes retained.",
+    "Every chapter and string verse label matches the catalog.",
+    "All word ids unique; every analysis reference and dictionary key resolves.",
+    "Only independent pre-disambiguation Morpheus inputs and pinned MorphGNT inputs used.",
+    "All recorded source hashes unchanged.",
+    "MorphGNT and Morpheus parsing decoder checked against representative finite, nominal, ambiguous and uninflected forms."
+  ],
+  "knownEditionGaps": {
+    "englishOnlyVerses": 20,
+    "location": "1 Samuel 17:12–31",
+    "sourceNumberingNotice": "Proverbs 30"
+  },
+  "dataBytes": 247641289
+}
